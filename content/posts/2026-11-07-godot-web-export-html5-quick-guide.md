@@ -8,12 +8,12 @@ image: assets/images/articles/godot-web-export-html5-quick-guide.png
 description: "Export a Godot 4 game to the web: settings, a local test server, the headers threads need, file size tips and a GDScript snippet for browser quirks."
 featured: false
 hidden: false
-updated: 2026-11-07
+updated: 2026-12-13
 ---
 
 **Export with Project > Export > Add > Web, keep "Use Threads" off, and test it through a local web server, not by double-clicking `index.html`.** That setup works for most Godot 4 games. This guide follows the official [Godot 4.7 web export docs](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html). We wrote it from those docs and did not run a browser build for this page.
 
-Last checked: 7 November 2026.
+Last checked: 7 November 2026. Save file notes updated 13 December 2026.
 
 ## 30-second answer
 
@@ -44,6 +44,16 @@ python serve.py --root .
 ```
 
 On some systems the command is `python3`. It opens your default browser. The docs say it is for testing only. Use a real web server such as Apache or nginx in production.
+
+## Check that saves really persist
+
+A save that survives a page reload is not proof that it will last. In a private window it can still be there after a reload, and then disappear when the private session ends. Check your own build like this:
+
+1. In a normal browser window, save a small value to `user://`, then reload the same URL.
+2. Close the browser completely, reopen it with the same profile and load the same URL again.
+3. Repeat in a new private window, then close all private windows and open a new one.
+
+The value should survive steps 1 and 2. Expect it to be gone after step 3. Do not rely on `OS.is_userfs_persistent()` alone: the [docs warn](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html#using-cookies-for-data-persistence) that it can give false positives.
 
 ## Only if you use threads: send two headers
 
@@ -108,7 +118,7 @@ Put the real music start inside `_start_game()`. The docs say fullscreen and mou
 
 | Limit | What to do |
 |---|---|
-| **Save files** | `user://` needs IndexedDB. Users must allow cookies, and private browsing prevents persistence |
+| **Save files** | `user://` needs IndexedDB. Users must allow cookies. Private browsing does not keep saves after the session ends, see [the persistence check](#check-that-saves-really-persist) |
 | **Background tabs** | The browser pauses the game when the tab is not active |
 | **Audio** | Since Godot 4.3 the default is Sample playback, which does not support AudioEffects, reverb, doppler or procedural audio |
 | **Networking** | Low-level networking is not available. Use HTTP requests, WebSocket (client) or WebRTC |
@@ -131,5 +141,7 @@ The engine `.wasm` file is large. Serve it compressed, and consider a custom exp
 
 - [Godot versions and support status](/godot-versions/)
 - [Godot vs Unity in 2026](/godot-vs-unity-2025/): web export differs between the engines
+
+**Correction, 13 December 2026:** we clarified that a save can survive a reload in a private window and still be lost when the session ends, and added a persistence check. Special thanks to laotoutou for [reporting it](https://github.com/godotawesome/godotawesome.github.io/issues/6).
 
 *Found an error? Use the [correction form](https://github.com/godotawesome/godotawesome.github.io/issues/new/choose).*
