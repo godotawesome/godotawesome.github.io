@@ -5,7 +5,30 @@
     <description>Your place for Godot Engine content: tutorials, projects, and community insights for indie developers and open-source creators.</description>
     <link>https://godotawesome.com/</link>
     <atom:link href="https://godotawesome.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 07:56:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:52:58 GMT</lastBuildDate>
+      <item>
+        <title>Is Godot Good for 3D? What Godot 4.8 Can Do (2026)</title>
+        <description>Is Godot good for 3D in 2026? A sourced Godot 4.8 feature table, 5 real limits (lighting, web, large worlds, terrain) and a first 3D scene checklist.</description>
+        <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        <link>https://godotawesome.com/is-godot-good-for-3d/</link>
+        <guid isPermaLink="true">https://godotawesome.com/is-godot-good-for-3d/</guid>
+        <category>Godot 4</category>
+        <category>3D</category>
+        <category>Rendering</category>
+        <category>GDScript</category>
+        <category>Tutorials</category>
+      </item>
+      <item>
+        <title>Godot Export to Windows .exe: Steps and Fixes (Godot 4.8)</title>
+        <description>Export a Godot 4.8 game to a Windows .exe in 5 steps, ship it as one file with Embed PCK, and fix 7 common errors: templates, icons, missing files and more.</description>
+        <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+        <link>https://godotawesome.com/godot-export-windows-exe/</link>
+        <guid isPermaLink="true">https://godotawesome.com/godot-export-windows-exe/</guid>
+        <category>Godot 4</category>
+        <category>Export</category>
+        <category>Windows</category>
+        <category>Tutorials</category>
+      </item>
       <item>
         <title>Godot Shader Tutorial for Beginners: 5 Simple 2D Effects (Godot 4)</title>
         <description>Godot shader tutorial for beginners: 5 copy-paste 2D canvas_item shaders (grayscale, hit flash, gradient, ring, dissolve) with GDScript for Godot 4.</description>
@@ -109,32 +132,6 @@
         <category>Godot 4.8</category>
         <category>Support</category>
         <category>News and Updates</category>
-      </item>
-      <item>
-        <title>Godot 4.7 Features: AreaLight3D, HDR Output and the New Asset Store</title>
-        <description>What Godot 4.7 added: AreaLight3D, HDR output, the new Asset Store, VirtualJoystick, Android XR support and more. Highlights and upgrade notes.</description>
-        <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-        <link>https://godotawesome.com/godot-4-7-features/</link>
-        <guid isPermaLink="true">https://godotawesome.com/godot-4-7-features/</guid>
-        <category>Godot 4.7</category>
-        <category>Release</category>
-        <category>AreaLight3D</category>
-        <category>HDR</category>
-        <category>Asset Store</category>
-        <category>News and Updates</category>
-      </item>
-      <item>
-        <title>Godot 4.6 to 4.7 Migration Guide: Breaking Changes and Fixes</title>
-        <description>Upgrading a project from Godot 4.6 to 4.7? The breaking changes, behavior changes and changed defaults, with a checklist and the fixes you need.</description>
-        <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-        <link>https://godotawesome.com/godot-4-6-to-4-7-migration/</link>
-        <guid isPermaLink="true">https://godotawesome.com/godot-4-6-to-4-7-migration/</guid>
-        <category>Godot 4.7</category>
-        <category>Migration</category>
-        <category>Breaking Changes</category>
-        <category>Jolt</category>
-        <category>GDScript</category>
-        <category>Quick Code</category>
       </item>
   </channel>
 </rss>

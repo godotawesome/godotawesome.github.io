@@ -141,6 +141,7 @@ The engine `.wasm` file is large. Serve it compressed, and consider a custom exp
 
 - [Godot versions and support status](/godot-versions/)
 - [Godot vs Unity in 2026](/godot-vs-unity-2025/): web export differs between the engines
+- [Godot export to Windows .exe](/godot-export-windows-exe/): the desktop version of this guide
 
 **Correction, 13 December 2026:** we clarified that a save can survive a reload in a private window and still be lost when the session ends, and added a persistence check. Special thanks to laotoutou for [reporting it](https://github.com/godotawesome/godotawesome.github.io/issues/6).
 
