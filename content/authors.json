@@ -46,5 +46,14 @@
     "avatar": "/assets/images/artcore-editorial.png",
     "web": "https://artcore.gg/",
     "description": "The editorial team of ARTCORE, a network of gaming clubs in Kazan and Tsaryovo. This guide shares a reproducible collision test for Godot developers."
+  },
+  "tover-wu": {
+    "order": 5,
+    "name": "Tover Wu",
+    "display_name": "Tover Wu",
+    "avatar": "/assets/images/tover-wu.png",
+    "web": "https://quady3d.com",
+    "twitter": "",
+    "description": "Represents Quady3D AI, a browser-based AI 3D workspace for generating and inspecting 3D models. Writes about preparing generated and repaired 3D assets for 3D printing and game workflows."
   }
 }
