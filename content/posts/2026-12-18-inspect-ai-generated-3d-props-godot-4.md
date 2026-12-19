@@ -191,7 +191,7 @@ For a repaired prop, keep the original export beside the repaired one during thi
 
 In Godot 4.8, calling `create_trimesh_collision()` on the repaired mesh and on `open-bracket.glb` each added a `StaticBody3D` with a `CollisionShape3D` using a `ConcavePolygonShape3D`. That is a fast way to get a static prop colliding, but it keeps the mesh's triangle detail. The repaired sample has 44,276 triangles, and its trimesh collision follows the same inward dent.
 
-For a prop the player can push, throw or walk around, inspect the generated shape and consider a simpler box, convex shape or cleaned collision proxy instead. Static level geometry and dynamic props have different needs; see the official [collision shapes guide](https://docs.godotengine.org/en/4.8/tutorials/physics/collision_shapes_3d.html). Also check the pivot, LOD and topology work that still has to be done by hand. The test pair above keeps the same general silhouette, but the repaired mesh is much denser and still has no gameplay-ready pivot or LOD.
+For a prop the player can push, throw or walk around, inspect the generated shape and consider a simpler box, convex shape or cleaned collision proxy instead. Static level geometry and dynamic props have different needs; see the official [collision shapes guide](https://docs.godotengine.org/en/4.8/tutorials/physics/collision_shapes_3d.html). Also check the pivot, LOD and topology work that still has to be done by hand. The repaired mesh is much denser than the original and still has no gameplay-ready pivot or LOD.
 
 ## Checklist before the prop enters your scene
 
