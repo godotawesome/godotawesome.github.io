@@ -5,7 +5,20 @@
     <description>Your place for Godot Engine content: tutorials, projects, and community insights for indie developers and open-source creators.</description>
     <link>https://godotawesome.com/</link>
     <atom:link href="https://godotawesome.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 07:52:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:23:54 GMT</lastBuildDate>
+      <item>
+        <title>Watertight Is Not Ready: A Pre-Import Inspection Checklist for AI-Generated Props in Godot 4</title>
+        <description>A tested Godot 4.8 inspection routine for AI-generated or repaired 3D props: check scale, pivots, boundary edges, materials and hierarchy before import.</description>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        <link>https://godotawesome.com/inspect-ai-generated-3d-props-godot-4/</link>
+        <guid isPermaLink="true">https://godotawesome.com/inspect-ai-generated-3d-props-godot-4/</guid>
+        <category>Godot 4</category>
+        <category>3D</category>
+        <category>GDScript</category>
+        <category>glTF</category>
+        <category>AI</category>
+        <category>Tutorials</category>
+      </item>
       <item>
         <title>Is Godot Good for 3D? What Godot 4.8 Can Do (2026)</title>
         <description>Is Godot good for 3D in 2026? A sourced Godot 4.8 feature table, 5 real limits (lighting, web, large worlds, terrain) and a first 3D scene checklist.</description>
@@ -119,19 +132,6 @@
         <category>MCP</category>
         <category>Failure Handling</category>
         <category>Development Tools</category>
-      </item>
-      <item>
-        <title>Godot Versions: Latest Stable, Release Dates and Support Status</title>
-        <description>Latest stable Godot is 4.7.2 and 4.8 is in beta 4. Every Godot 4 release with date, support status and what changed, so you know which version to use.</description>
-        <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-        <link>https://godotawesome.com/godot-versions/</link>
-        <guid isPermaLink="true">https://godotawesome.com/godot-versions/</guid>
-        <category>Godot Versions</category>
-        <category>Release</category>
-        <category>Godot 4.7</category>
-        <category>Godot 4.8</category>
-        <category>Support</category>
-        <category>News and Updates</category>
       </item>
   </channel>
 </rss>
