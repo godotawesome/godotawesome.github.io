@@ -55,5 +55,12 @@
     "web": "https://quady3d.com",
     "twitter": "",
     "description": "Represents Quady3D AI, a browser-based AI 3D workspace for generating and inspecting 3D models. Writes about preparing generated and repaired 3D assets for 3D printing and game workflows."
+  },
+  "united-digiart-vision": {
+    "name": "United DigiArt Vision",
+    "display_name": "United DigiArt Vision",
+    "type": "Organization",
+    "avatar": "/assets/images/united-digiart-vision.png",
+    "description": "We build offline tools for game audio and test how layered WAV files play in Godot."
   }
 }
