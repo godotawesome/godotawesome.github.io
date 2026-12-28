@@ -5,7 +5,31 @@
     <description>Your place for Godot Engine content: tutorials, projects, and community insights for indie developers and open-source creators.</description>
     <link>https://godotawesome.com/</link>
     <atom:link href="https://godotawesome.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 12:23:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:04:56 GMT</lastBuildDate>
+      <item>
+        <title>Fix Wrong-Way glTF Animations in Godot 4.8</title>
+        <description>A measured glTF rotation import problem, the Godot optimizer workaround, and how to compare real animation keys before and after reimporting.</description>
+        <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+        <link>https://godotawesome.com/godot-gltf-rotation-import-optimizer/</link>
+        <guid isPermaLink="true">https://godotawesome.com/godot-gltf-rotation-import-optimizer/</guid>
+        <category>Godot 4</category>
+        <category>glTF</category>
+        <category>Animation</category>
+        <category>3D Modeling</category>
+        <category>Tutorials</category>
+        <category>3D Modeling</category>
+      </item>
+      <item>
+        <title>Why two WAV loops drift apart in Godot 4.8</title>
+        <description>Check Godot 4.8 WAV loop markers with two silent files. Measure how one frame becomes a 2 ms gap after 96 repeats, then verify the fix with a second import.</description>
+        <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        <link>https://godotawesome.com/wav-loop-drift/</link>
+        <guid isPermaLink="true">https://godotawesome.com/wav-loop-drift/</guid>
+        <category>GDScript</category>
+        <category>Godot 4</category>
+        <category>Audio</category>
+        <category>Tutorials</category>
+      </item>
       <item>
         <title>Watertight Is Not Ready: A Pre-Import Inspection Checklist for AI-Generated Props in Godot 4</title>
         <description>A tested Godot 4.8 inspection routine for AI-generated or repaired 3D props: check scale, pivots, boundary edges, materials and hierarchy before import.</description>
@@ -107,31 +131,6 @@
         <category>HTML5</category>
         <category>GDScript</category>
         <category>Quick Code</category>
-      </item>
-      <item>
-        <title>Godot AI Code Policy 2026: What It Means for Contributors and Game Developers</title>
-        <description>Godot's 2026 contribution policy bans AI-written engine code and vibe coding. What it covers, what it does not, and why you can still use AI for your own game.</description>
-        <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-        <link>https://godotawesome.com/godot-ai-code-policy/</link>
-        <guid isPermaLink="true">https://godotawesome.com/godot-ai-code-policy/</guid>
-        <category>Godot</category>
-        <category>AI</category>
-        <category>Contributing</category>
-        <category>Policy</category>
-        <category>Open Source</category>
-        <category>News and Updates</category>
-      </item>
-      <item>
-        <title>Interrupted scene-edit tools in Godot: inspect before retrying</title>
-        <description>Recover an interrupted Godot scene edit with fresh readback. A tested Godot 4.7.2 lab shows when to retry, skip the write, or return unknown.</description>
-        <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-        <link>https://godotawesome.com/interrupted-scene-edit-tools/</link>
-        <guid isPermaLink="true">https://godotawesome.com/interrupted-scene-edit-tools/</guid>
-        <category>Godot 4</category>
-        <category>GDScript</category>
-        <category>MCP</category>
-        <category>Failure Handling</category>
-        <category>Development Tools</category>
       </item>
   </channel>
 </rss>

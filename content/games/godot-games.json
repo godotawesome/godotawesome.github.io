@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": 1,
     "mock": false,
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-28",
     "currency": "USD"
   },
   "games": [
@@ -10,7 +10,7 @@
       "id": "slay-the-spire-2",
       "name": "Slay the Spire 2",
       "steam_appid": 2868840,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg?t=1787169309",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg?t=1797608977",
       "release_date": "2026-03-05",
       "status": "early_access",
       "developers": [
@@ -35,8 +35,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 190744,
-        "positive_pct": 62,
+        "total": 220172,
+        "positive_pct": 66,
         "url": "https://steamdb.info/app/2868840/charts/"
       },
       "time_to_beat": {
@@ -59,7 +59,7 @@
       },
       "article": "/slay-the-spire-2-godot-success-story/",
       "description": "The sequel to the genre-defining deckbuilder: climb a spire, build a deck from cards found along the way and pick relics that change how runs play out.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2868840/",
@@ -70,7 +70,7 @@
       "id": "buckshot-roulette",
       "name": "Buckshot Roulette",
       "steam_appid": 2835570,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/capsule_231x87.jpg?t=1783085442",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/capsule_231x87.jpg?t=1797423320",
       "release_date": "2024-04-04",
       "status": "released",
       "developers": [
@@ -94,7 +94,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 112655,
+        "total": 114979,
         "positive_pct": 95,
         "url": "https://steamdb.info/app/2835570/charts/"
       },
@@ -118,7 +118,7 @@
       },
       "article": "/buckshot-roulette/",
       "description": "A tense tabletop horror game where you and a dealer take turns with a shotgun loaded with live and blank shells, using items to tilt the odds.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Time to beat from Alihan's Nov 2025 table, not re-checked (HowLongToBeat blocks automated access). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2835570/",
@@ -129,7 +129,7 @@
       "id": "brotato",
       "name": "Brotato",
       "steam_appid": 1942280,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/09947fd735e89f74581eeed42167403f68235208/capsule_231x87_alt_assets_4.jpg?t=1793641955",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/6165a15f07dda4b755fd1b29aefd411710318119/capsule_231x87.jpg?t=1797559420",
       "release_date": "2023-06-23",
       "status": "released",
       "developers": [
@@ -154,7 +154,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 113748,
+        "total": 117013,
         "positive_pct": 95,
         "url": "https://steamdb.info/app/1942280/charts/"
       },
@@ -178,7 +178,7 @@
       },
       "article": "/brotato-godot-success-story/",
       "description": "An arena shooter where a potato carries up to six weapons at once and survives waves of aliens by stacking items and traits into a build.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2022-09-27. Release date shows the 1.0 date. Time to beat from Alihan's Nov 2025 table, not re-checked (HowLongToBeat blocks automated access). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1942280/",
@@ -189,7 +189,7 @@
       "id": "machine-party",
       "name": "Machine Party",
       "steam_appid": 4108000,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108000/5986ba4057fa210d0f96bd470e41a0dd439ed6fb/capsule_231x87.jpg?t=1793352925",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108000/5986ba4057fa210d0f96bd470e41a0dd439ed6fb/capsule_231x87.jpg?t=1795691132",
       "release_date": "2026-07-30",
       "status": "released",
       "developers": [
@@ -217,8 +217,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 5103,
-        "positive_pct": 86,
+        "total": 7108,
+        "positive_pct": 89,
         "url": "https://steamdb.info/app/4108000/charts/"
       },
       "time_to_beat": {
@@ -241,7 +241,7 @@
       },
       "article": "",
       "description": "A co-op party game collection for friends where every round is a deadly minigame and losing usually means your character dies.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/4108000/",
@@ -275,7 +275,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 23509,
+        "total": 23835,
         "positive_pct": 96,
         "url": "https://steamdb.info/app/1388770/charts/"
       },
@@ -299,7 +299,7 @@
       },
       "article": "",
       "description": "A deliberately garish immersive sim shooter about corporate assassination, with open levels, stealth options and a strange in-game economy.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2021-01-04. Release date shows the 1.0 date. Time to beat from Alihan's Nov 2025 table, not re-checked (HowLongToBeat blocks automated access). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1388770/",
@@ -336,7 +336,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 19340,
+        "total": 20046,
         "positive_pct": 92,
         "url": "https://steamdb.info/app/1637320/charts/"
       },
@@ -360,7 +360,7 @@
       },
       "article": "",
       "description": "Dig under your dome for resources between attack waves, then rush back to defend it with the upgrades you bought.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Time to beat from Alihan's Nov 2025 table, not re-checked (HowLongToBeat blocks automated access). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1637320/",
@@ -396,7 +396,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 10113,
+        "total": 10336,
         "positive_pct": 96,
         "url": "https://steamdb.info/app/2754380/charts/"
       },
@@ -420,7 +420,7 @@
       },
       "article": "",
       "description": "A genealogy mystery set on a 1998 style internet, where you search old web pages for clues to rebuild the family tree behind a secretive company.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2754380/",
@@ -455,7 +455,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 39771,
+        "total": 40451,
         "positive_pct": 96,
         "url": "https://steamdb.info/app/2212330/charts/"
       },
@@ -479,7 +479,7 @@
       },
       "article": "",
       "description": "A turn-based fighting game where both players plan each move frame by frame and then watch the fight play out. Online and LAN matches.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2212330/",
@@ -518,7 +518,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 19121,
+        "total": 19327,
         "positive_pct": 91,
         "url": "https://steamdb.info/app/2427700/charts/"
       },
@@ -543,7 +543,7 @@
       },
       "article": "",
       "description": "A PvP auto battler where you buy and craft items and arrange them in a grid backpack before each fight against another player's build.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2024-03-08. Release date shows the 1.0 date. Revenue from Alihan's Nov 2025 table, not refreshed (Sensor Tower rate limit on 2026-11-14). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2427700/",
@@ -579,7 +579,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 9094,
+        "total": 9163,
         "positive_pct": 94,
         "url": "https://steamdb.info/app/1321440/charts/"
       },
@@ -603,7 +603,7 @@
       },
       "article": "",
       "description": "An open world monster collecting RPG where you record creatures on cassettes and fuse any two forms into new ones during turn-based battles.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Time to beat from Alihan's Nov 2025 table, not re-checked (HowLongToBeat blocks automated access). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1321440/",
@@ -637,8 +637,8 @@
         "Windows"
       ],
       "reviews": {
-        "total": 9252,
-        "positive_pct": 83,
+        "total": 9800,
+        "positive_pct": 84,
         "url": "https://steamdb.info/app/1963610/charts/"
       },
       "time_to_beat": {
@@ -661,7 +661,7 @@
       },
       "article": "",
       "description": "A hardcore single player survival shooter set on the Finland and Russia border, where you scavenge and prepare before entering a permadeath zone.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Moved from Unity to Godot in 2023. Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1963610/",
@@ -672,7 +672,7 @@
       "id": "the-case-of-the-golden-idol",
       "name": "The Case of the Golden Idol",
       "steam_appid": 1677770,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/2dcd55f8da5c86769acbf39a25ddc50423046df9/capsule_231x87.jpg?t=1793622874",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/2dcd55f8da5c86769acbf39a25ddc50423046df9/capsule_231x87.jpg?t=1796664144",
       "release_date": "2022-10-13",
       "status": "released",
       "developers": [
@@ -697,7 +697,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 9962,
+        "total": 10029,
         "positive_pct": 97,
         "url": "https://steamdb.info/app/1677770/charts/"
       },
@@ -721,11 +721,71 @@
       },
       "article": "",
       "description": "A detective puzzle game where you examine frozen crime scenes and fill in names, motives and methods to explain a series of deaths.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1677770/",
         "https://godotengine.org/showcase/case-of-the-golden-idol/"
+      ]
+    },
+    {
+      "id": "dungeons-and-degenerate-gamblers",
+      "name": "Dungeons & Degenerate Gamblers",
+      "steam_appid": 2400510,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/capsule_231x87.jpg?t=1793807090",
+      "release_date": "2024-08-08",
+      "status": "released",
+      "developers": [
+        {
+          "name": "Purple Moss Collectors",
+          "url": "https://store.steampowered.com/search/?developer=Purple%20Moss%20Collectors"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Yogscast Games",
+          "url": "https://store.steampowered.com/search/?publisher=Yogscast%20Games"
+        }
+      ],
+      "genres": [
+        "roguelike",
+        "deckbuilder"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "reviews": {
+        "total": 3147,
+        "positive_pct": 81,
+        "url": "https://steamdb.info/app/2400510/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 4300000,
+        "url": "https://app.sensortower.com/vgi/game/dungeons-degenerate-gamblers",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/2400510/"
+      },
+      "godot_proof": {
+        "url": "https://steamdb.info/app/2400510/",
+        "type": "steamdb_tech"
+      },
+      "article": "",
+      "description": "A blackjack roguelike where you build a deck of odd cards, from tarot to business cards, and beat gamblers in a seedy tavern.",
+      "last_checked": "2026-12-28",
+      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/2400510/",
+        "https://steamdb.info/tech/Engine/Godot/"
       ]
     },
     {
@@ -756,7 +816,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 31064,
+        "total": 31240,
         "positive_pct": 95,
         "url": "https://steamdb.info/app/2218750/charts/"
       },
@@ -780,11 +840,69 @@
       },
       "article": "",
       "description": "A horde survival game styled after late 90s action RPGs: pick a hero, gather gear and traits, and last as long as possible against waves of monsters.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2023-05-24. Release date shows the 1.0 date. Time to beat from Alihan's Nov 2025 table, not re-checked (HowLongToBeat blocks automated access). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2218750/",
         "https://godotengine.org/showcase/halls-of-torment/"
+      ]
+    },
+    {
+      "id": "pratfall",
+      "name": "Pratfall",
+      "steam_appid": 4244510,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244510/e50e78b2fa42aae2370ac4162668387a1e434013/capsule_231x87.jpg?t=1795605840",
+      "release_date": "2026-04-20",
+      "status": "released",
+      "developers": [
+        {
+          "name": "Quad Head",
+          "url": "https://store.steampowered.com/search/?developer=Quad%20Head"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Quad Head",
+          "url": "https://store.steampowered.com/search/?publisher=Quad%20Head"
+        }
+      ],
+      "genres": [
+        "co-op",
+        "platformer"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "reviews": {
+        "total": 3892,
+        "positive_pct": 91,
+        "url": "https://steamdb.info/app/4244510/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 3700000,
+        "url": "https://app.sensortower.com/vgi/game/pratfall",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/4244510/"
+      },
+      "godot_proof": {
+        "url": "https://godotengine.org/showcase/pratfall/",
+        "type": "official_showcase"
+      },
+      "article": "",
+      "description": "A co-op game for groups where players fall, dig and blow their way down a trap filled cave to find a lost dog.",
+      "last_checked": "2026-12-28",
+      "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/4244510/",
+        "https://godotengine.org/showcase/pratfall/"
       ]
     },
     {
@@ -815,7 +933,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 16275,
+        "total": 16617,
         "positive_pct": 96,
         "url": "https://steamdb.info/app/1574820/charts/"
       },
@@ -839,11 +957,68 @@
       },
       "article": "/until-then/",
       "description": "A narrative adventure set in the Philippines that follows a high school student whose life unravels after a chance meeting and a string of odd events.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Time to beat from Alihan's Nov 2025 table, not re-checked (HowLongToBeat blocks automated access). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1574820/",
         "https://godotengine.org/showcase/until-then/"
+      ]
+    },
+    {
+      "id": "ballionaire",
+      "name": "Ballionaire",
+      "steam_appid": 2667120,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/c2e9a5970105d5babc0c0ad6e80f57d533d880d2/capsule_231x87.jpg?t=1794830863",
+      "release_date": "2024-12-10",
+      "status": "released",
+      "developers": [
+        {
+          "name": "newobject",
+          "url": "https://store.steampowered.com/search/?developer=newobject"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Raw Fury",
+          "url": "https://store.steampowered.com/search/?publisher=Raw%20Fury"
+        }
+      ],
+      "genres": [
+        "roguelike"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "reviews": {
+        "total": 2439,
+        "positive_pct": 85,
+        "url": "https://steamdb.info/app/2667120/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 3500000,
+        "url": "https://app.sensortower.com/vgi/game/ballionaire",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/2667120/"
+      },
+      "godot_proof": {
+        "url": "https://steamdb.info/app/2667120/",
+        "type": "steamdb_tech"
+      },
+      "article": "",
+      "description": "A physics roguelike where balls drop through a board of triggers and you place pieces to build combos that pay out more money each round.",
+      "last_checked": "2026-12-28",
+      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/2667120/",
+        "https://steamdb.info/tech/Engine/Godot/"
       ]
     },
     {
@@ -875,7 +1050,7 @@
         "macOS"
       ],
       "reviews": {
-        "total": 4853,
+        "total": 4991,
         "positive_pct": 72,
         "url": "https://steamdb.info/app/2336220/charts/"
       },
@@ -899,7 +1074,7 @@
       },
       "article": "",
       "description": "Run a drink shop with friends online: stock ingredients, take orders, mix drinks and clean up across roguelite runs.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet. Early access: 2024-02-21.",
       "sources": [
         "https://store.steampowered.com/app/2336220/",
@@ -910,7 +1085,7 @@
       "id": "tiny-pasture",
       "name": "Tiny Pasture",
       "steam_appid": 3167550,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167550/2f6c7e85bcc108efead4eb9f7e1ae0b029111fe9/capsule_231x87.jpg?t=1794483984",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167550/2f6c7e85bcc108efead4eb9f7e1ae0b029111fe9/capsule_231x87.jpg?t=1797239801",
       "release_date": "2025-02-18",
       "status": "released",
       "developers": [
@@ -934,7 +1109,7 @@
         "macOS"
       ],
       "reviews": {
-        "total": 7132,
+        "total": 7193,
         "positive_pct": 92,
         "url": "https://steamdb.info/app/3167550/charts/"
       },
@@ -958,7 +1133,7 @@
       },
       "article": "",
       "description": "A small desktop companion game where animals live along the bottom of your screen while you work, and you collect new kinds over time.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Time to beat from Alihan's Nov 2025 table, not re-checked (HowLongToBeat blocks automated access). Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3167550/",
@@ -969,7 +1144,7 @@
       "id": "sir-we-have-an-orc-problem",
       "name": "Sir, We Have an Orc Problem",
       "steam_appid": 4594150,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4594150/6450ed07d4c55cde27a797bca9a43292a3326091/capsule_231x87.jpg?t=1792747497",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4594150/6450ed07d4c55cde27a797bca9a43292a3326091/capsule_231x87.jpg?t=1797410618",
       "release_date": "2026-07-28",
       "status": "released",
       "developers": [
@@ -993,8 +1168,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 4969,
-        "positive_pct": 85,
+        "total": 5415,
+        "positive_pct": 86,
         "url": "https://steamdb.info/app/4594150/charts/"
       },
       "time_to_beat": {
@@ -1017,7 +1192,7 @@
       },
       "article": "",
       "description": "An incremental tower defense game where you hold off huge waves of orcs and spend the rewards on stronger guns, bombs and lasers.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/4594150/",
@@ -1028,7 +1203,7 @@
       "id": "fortune-mill",
       "name": "Fortune Mill",
       "steam_appid": 4731620,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/baf682fe0acb0b037a0825b85d7b60bb203f76d7/capsule_231x87.jpg?t=1788113305",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4731620/baf682fe0acb0b037a0825b85d7b60bb203f76d7/capsule_231x87.jpg?t=1797206479",
       "release_date": "2026-06-02",
       "status": "released",
       "developers": [
@@ -1051,8 +1226,8 @@
         "macOS"
       ],
       "reviews": {
-        "total": 4091,
-        "positive_pct": 81,
+        "total": 4763,
+        "positive_pct": 82,
         "url": "https://steamdb.info/app/4731620/charts/"
       },
       "time_to_beat": {
@@ -1075,7 +1250,7 @@
       },
       "article": "",
       "description": "An incremental game built from small games of chance like darts, pachinko and scratch cards, where each one boosts the others on the way to one million dollars.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/4731620/",
@@ -1113,7 +1288,7 @@
         "Android"
       ],
       "reviews": {
-        "total": 10267,
+        "total": 10292,
         "positive_pct": 93,
         "url": "https://steamdb.info/app/1404850/charts/"
       },
@@ -1139,7 +1314,7 @@
       },
       "article": "",
       "description": "A roguelike deckbuilder played on a slot machine: add symbols that combo with each other and earn enough coins to pay rising rent.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2021-01-08. Release date shows the 1.0 date. Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1404850/",
@@ -1150,7 +1325,7 @@
       "id": "sovereign-tower",
       "name": "Sovereign Tower",
       "steam_appid": 4113940,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4113940/08f713104c04740bb30f585787db8ae39b8372fe/capsule_231x87.jpg?t=1792401439",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4113940/08f713104c04740bb30f585787db8ae39b8372fe/capsule_231x87.jpg?t=1796050262",
       "release_date": "2026-08-06",
       "status": "released",
       "developers": [
@@ -1174,8 +1349,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 4206,
-        "positive_pct": 93,
+        "total": 5497,
+        "positive_pct": 94,
         "url": "https://steamdb.info/app/4113940/charts/"
       },
       "time_to_beat": {
@@ -1198,7 +1373,7 @@
       },
       "article": "",
       "description": "A story focused management RPG where you rule a magical tower, send knights on quests and rewind time to change outcomes.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/4113940/",
@@ -1209,7 +1384,7 @@
       "id": "pathogenic",
       "name": "Pathogenic",
       "steam_appid": 3808690,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/9bd6c9c12a0b5053331b8a3c3998fe06e7ca08e6/capsule_231x87.jpg?t=1794309066",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/9bd6c9c12a0b5053331b8a3c3998fe06e7ca08e6/capsule_231x87.jpg?t=1797410267",
       "release_date": "2026-07-16",
       "status": "released",
       "developers": [
@@ -1234,8 +1409,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 5173,
-        "positive_pct": 93,
+        "total": 6717,
+        "positive_pct": 94,
         "url": "https://steamdb.info/app/3808690/charts/"
       },
       "time_to_beat": {
@@ -1258,7 +1433,7 @@
       },
       "article": "",
       "description": "A cellular roguelike shooter where you play a pathogen spreading through a procedurally generated body and evolving against its immune system.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3808690/",
@@ -1298,8 +1473,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 4961,
-        "positive_pct": 93,
+        "total": 5535,
+        "positive_pct": 94,
         "url": "https://steamdb.info/app/3641000/charts/"
       },
       "time_to_beat": {
@@ -1322,10 +1497,69 @@
       },
       "article": "",
       "description": "A mystery from the makers of The Roottrees are Dead: use a device that shows echoes of the past to work out what happened at a house in 1936.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3641000/",
+        "https://steamdb.info/tech/Engine/Godot/"
+      ]
+    },
+    {
+      "id": "the-rise-of-the-golden-idol",
+      "name": "The Rise of the Golden Idol",
+      "steam_appid": 2716400,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716400/6e347e6dc24a715af7e06265d3ee2664e8067aab/capsule_231x87.jpg?t=1782893698",
+      "release_date": "2024-11-12",
+      "status": "released",
+      "developers": [
+        {
+          "name": "Color Gray Games",
+          "url": "https://store.steampowered.com/search/?developer=Color%20Gray%20Games"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Playstack",
+          "url": "https://store.steampowered.com/search/?publisher=Playstack"
+        }
+      ],
+      "genres": [
+        "detective",
+        "puzzle"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "reviews": {
+        "total": 3911,
+        "positive_pct": 92,
+        "url": "https://steamdb.info/app/2716400/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 1800000,
+        "url": "https://app.sensortower.com/vgi/game/the-rise-of-the-golden-idol",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/2716400/"
+      },
+      "godot_proof": {
+        "url": "https://steamdb.info/app/2716400/",
+        "type": "steamdb_tech"
+      },
+      "article": "",
+      "description": "The standalone sequel to The Case of the Golden Idol: solve 20 cases set in the 1970s by studying frozen scenes and working out who did what.",
+      "last_checked": "2026-12-28",
+      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/2716400/",
         "https://steamdb.info/tech/Engine/Godot/"
       ]
     },
@@ -1357,7 +1591,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 4946,
+        "total": 5594,
         "positive_pct": 93,
         "url": "https://steamdb.info/app/3495730/charts/"
       },
@@ -1381,7 +1615,7 @@
       },
       "article": "",
       "description": "A first-person sandbox where you explore, build and survive in a strange dreamlike block world full of odd creatures.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3495730/",
@@ -1419,7 +1653,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 13650,
+        "total": 13732,
         "positive_pct": 92,
         "url": "https://steamdb.info/app/2075070/charts/"
       },
@@ -1443,11 +1677,204 @@
       },
       "article": "",
       "description": "A psychological horror game built around a friendly early 2000s desktop assistant that gradually learns too much about you.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2075070/",
         "https://godotengine.org/showcase/kinitopet/"
+      ]
+    },
+    {
+      "id": "megaloot",
+      "name": "Megaloot",
+      "steam_appid": 2440380,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2440380/85b1a84ce7148e63efb4ecdc48de6db2705f0150/capsule_231x87.jpg?t=1798127884",
+      "release_date": "2024-08-30",
+      "status": "released",
+      "developers": [
+        {
+          "name": "axilirate",
+          "url": "https://store.steampowered.com/search/?developer=axilirate"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Ravenage Games",
+          "url": "https://store.steampowered.com/search/?publisher=Ravenage%20Games"
+        },
+        {
+          "name": "Sidekick Publishing",
+          "url": "https://store.steampowered.com/search/?publisher=Sidekick%20Publishing"
+        }
+      ],
+      "genres": [
+        "roguelike",
+        "inventory"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "reviews": {
+        "total": 3816,
+        "positive_pct": 71,
+        "url": "https://steamdb.info/app/2440380/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 1500000,
+        "url": "https://app.sensortower.com/vgi/game/megaloot",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/2440380/",
+        "itch": "https://axilirate.itch.io/megaloot"
+      },
+      "godot_proof": {
+        "url": "https://axilirate.itch.io/megaloot",
+        "type": "store_page"
+      },
+      "article": "",
+      "description": "An inventory management roguelike RPG where each run starts from nothing and you shape a build entirely from the loot you choose to keep.",
+      "last_checked": "2026-12-28",
+      "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/2440380/",
+        "https://axilirate.itch.io/megaloot"
+      ]
+    },
+    {
+      "id": "gamblers-table",
+      "name": "Gamblers Table",
+      "steam_appid": 3618390,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618390/a124031054ec59b4ee9056921cfd77f28b048e03/capsule_231x87.jpg?t=1796915138",
+      "release_date": "2026-01-11",
+      "status": "released",
+      "developers": [
+        {
+          "name": "greenpixels",
+          "url": "https://store.steampowered.com/search/?developer=greenpixels"
+        },
+        {
+          "name": "Bossforge",
+          "url": "https://store.steampowered.com/search/?developer=Bossforge"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "greenpixels",
+          "url": "https://store.steampowered.com/search/?publisher=greenpixels"
+        },
+        {
+          "name": "Bossforge",
+          "url": "https://store.steampowered.com/search/?publisher=Bossforge"
+        }
+      ],
+      "genres": [
+        "idle"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "reviews": {
+        "total": 3482,
+        "positive_pct": 76,
+        "url": "https://steamdb.info/app/3618390/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 1400000,
+        "url": "https://app.sensortower.com/vgi/game/gamblers-table",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/3618390/"
+      },
+      "godot_proof": {
+        "url": "https://steamdb.info/app/3618390/",
+        "type": "steamdb_tech"
+      },
+      "article": "",
+      "description": "An incremental game about flipping coins for money, buying better coins and hiring helpers that automate the flipping for you.",
+      "last_checked": "2026-12-28",
+      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/3618390/",
+        "https://steamdb.info/tech/Engine/Godot/"
+      ]
+    },
+    {
+      "id": "a-game-about-feeding-a-black-hole",
+      "name": "A Game About Feeding A Black Hole",
+      "steam_appid": 3694480,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/1f36c4af76ec3bce175e9f2ec8941742e3a9a838/capsule_231x87.jpg?t=1797560189",
+      "release_date": "2025-12-15",
+      "status": "released",
+      "developers": [
+        {
+          "name": "Aarimous",
+          "url": "https://store.steampowered.com/search/?developer=Aarimous"
+        },
+        {
+          "name": "Thornity",
+          "url": "https://store.steampowered.com/search/?developer=Thornity"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Aarimous and Thornity",
+          "url": "https://store.steampowered.com/search/?publisher=Aarimous%20and%20Thornity"
+        }
+      ],
+      "genres": [
+        "idle",
+        "space"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "reviews": {
+        "total": 3874,
+        "positive_pct": 88,
+        "url": "https://steamdb.info/app/3694480/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 1200000,
+        "url": "https://app.sensortower.com/vgi/game/a-game-about-feeding-a-black-hole",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/3694480/"
+      },
+      "godot_proof": {
+        "url": "https://steamdb.info/app/3694480/",
+        "type": "steamdb_tech"
+      },
+      "article": "",
+      "description": "A short incremental game where you destroy asteroids, planets and stars to feed their matter to a black hole.",
+      "last_checked": "2026-12-28",
+      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/3694480/",
+        "https://steamdb.info/tech/Engine/Godot/"
       ]
     },
     {
@@ -1478,7 +1905,7 @@
         "macOS"
       ],
       "reviews": {
-        "total": 7914,
+        "total": 7985,
         "positive_pct": 91,
         "url": "https://steamdb.info/app/2276930/charts/"
       },
@@ -1502,7 +1929,7 @@
       },
       "article": "",
       "description": "A relaxing idle game where you buy fish, raise them in real time and sell them to upgrade and decorate your aquarium.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2276930/",
@@ -1535,7 +1962,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 9031,
+        "total": 9390,
         "positive_pct": 96,
         "url": "https://steamdb.info/app/3372980/charts/"
       },
@@ -1559,7 +1986,7 @@
       },
       "article": "",
       "description": "A short incremental game about building up a wizard tower, studying magic and summoning spirits to work for you.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3372980/",
@@ -1596,7 +2023,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 4579,
+        "total": 5173,
         "positive_pct": 97,
         "url": "https://steamdb.info/app/3711590/charts/"
       },
@@ -1620,7 +2047,7 @@
       },
       "article": "",
       "description": "A horror game set on an endless train, where you and other trapped passengers spot anomalies to survive a demon.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3711590/",
@@ -1653,7 +2080,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 13960,
+        "total": 14022,
         "positive_pct": 97,
         "url": "https://steamdb.info/app/3107330/charts/"
       },
@@ -1677,7 +2104,7 @@
       },
       "article": "",
       "description": "A short incremental game about breaking nodes with your cursor and upgrading until you destroy reality.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3107330/",
@@ -1685,10 +2112,73 @@
       ]
     },
     {
+      "id": "horripilant",
+      "name": "Horripilant",
+      "steam_appid": 3525970,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3525970/e82831e316f57878e0edd22f8731da17f8091f64/capsule_231x87.jpg?t=1797345443",
+      "release_date": "2026-02-20",
+      "status": "released",
+      "developers": [
+        {
+          "name": "Alexandre Declos ",
+          "url": "https://store.steampowered.com/search/?developer=Alexandre%20Declos%20"
+        },
+        {
+          "name": "Pas Game Studio",
+          "url": "https://store.steampowered.com/search/?developer=Pas%20Game%20Studio"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Black Lantern Collective",
+          "url": "https://store.steampowered.com/search/?publisher=Black%20Lantern%20Collective"
+        }
+      ],
+      "genres": [
+        "idle",
+        "horror"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "reviews": {
+        "total": 3633,
+        "positive_pct": 92,
+        "url": "https://steamdb.info/app/3525970/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 855000,
+        "url": "https://app.sensortower.com/vgi/game/horripilant",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/3525970/"
+      },
+      "godot_proof": {
+        "url": "https://steamdb.info/app/3525970/",
+        "type": "steamdb_tech"
+      },
+      "article": "",
+      "description": "A dark idle incremental dungeon crawler set in a forgotten underworld, where you keep growing stronger until you can face a god.",
+      "last_checked": "2026-12-28",
+      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/3525970/",
+        "https://steamdb.info/tech/Engine/Godot/"
+      ]
+    },
+    {
       "id": "click-the-button",
       "name": "Click the Button",
       "steam_appid": 3946950,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/322299ee17e59eafc395a1b9d023612bd7a17f87/capsule_231x87.jpg?t=1788017433",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/322299ee17e59eafc395a1b9d023612bd7a17f87/capsule_231x87.jpg?t=1795714399",
       "release_date": "2026-08-26",
       "status": "released",
       "developers": [
@@ -1710,8 +2200,8 @@
         "Windows"
       ],
       "reviews": {
-        "total": 5323,
-        "positive_pct": 93,
+        "total": 6124,
+        "positive_pct": 94,
         "url": "https://steamdb.info/app/3946950/charts/"
       },
       "time_to_beat": {
@@ -1734,11 +2224,72 @@
       },
       "article": "",
       "description": "An incremental game about clicking a button to earn reward chests and upgrading your skills to get more out of each click.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3946950/",
         "https://steamdb.info/tech/Engine/Godot/"
+      ]
+    },
+    {
+      "id": "endoparasitic",
+      "name": "Endoparasitic",
+      "steam_appid": 2124780,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124780/capsule_231x87.jpg?t=1797360514",
+      "release_date": "2022-10-24",
+      "status": "released",
+      "developers": [
+        {
+          "name": "Miziziziz",
+          "url": "https://store.steampowered.com/search/?developer=Miziziziz"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Deep Root Interactive",
+          "url": "https://store.steampowered.com/search/?publisher=Deep%20Root%20Interactive"
+        }
+      ],
+      "genres": [
+        "horror",
+        "action"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "reviews": {
+        "total": 3017,
+        "positive_pct": 94,
+        "url": "https://steamdb.info/app/2124780/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 683000,
+        "url": "https://app.sensortower.com/vgi/game/endoparasitic",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/2124780/",
+        "itch": "https://nartier.itch.io/endoparasitic"
+      },
+      "godot_proof": {
+        "url": "https://godotengine.org/showcase/endoparasitic/",
+        "type": "official_showcase"
+      },
+      "article": "",
+      "description": "A horror action game where a badly injured scientist drags himself through an infested research lab, using syringes to stay alive.",
+      "last_checked": "2026-12-28",
+      "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/2124780/",
+        "https://godotengine.org/showcase/endoparasitic/"
       ]
     },
     {
@@ -1769,7 +2320,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 3436,
+        "total": 3452,
         "positive_pct": 95,
         "url": "https://steamdb.info/app/2726450/charts/"
       },
@@ -1793,11 +2344,69 @@
       },
       "article": "",
       "description": "A twin-stick shooter where the game window keeps shrinking and you shoot its edges to push it around your desktop.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2726450/",
         "https://godotengine.org/showcase/windowkill/"
+      ]
+    },
+    {
+      "id": "cornerpond",
+      "name": "Cornerpond",
+      "steam_appid": 3454590,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454590/2475bf10d56643793415ec8db9d8cb51156ecb98/capsule_231x87.jpg?t=1745247733",
+      "release_date": "2025-04-21",
+      "status": "released",
+      "developers": [
+        {
+          "name": "foolsroom",
+          "url": "https://store.steampowered.com/search/?developer=foolsroom"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "foolsroom",
+          "url": "https://store.steampowered.com/search/?publisher=foolsroom"
+        }
+      ],
+      "genres": [
+        "idle",
+        "cozy"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "reviews": {
+        "total": 2610,
+        "positive_pct": 96,
+        "url": "https://steamdb.info/app/3454590/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": 245000,
+        "url": "https://app.sensortower.com/vgi/game/cornerpond",
+        "source": "sensortower"
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/3454590/"
+      },
+      "godot_proof": {
+        "url": "https://steamdb.info/app/3454590/",
+        "type": "steamdb_tech"
+      },
+      "article": "",
+      "description": "An idle fishing game that sits in a corner of your screen, letting you catch rare fish and buy upgrades while you do other things.",
+      "last_checked": "2026-12-28",
+      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/3454590/",
+        "https://steamdb.info/tech/Engine/Godot/"
       ]
     },
     {
@@ -1827,7 +2436,7 @@
         "macOS"
       ],
       "reviews": {
-        "total": 9728,
+        "total": 9837,
         "positive_pct": 98,
         "url": "https://steamdb.info/app/2570630/charts/"
       },
@@ -1853,132 +2462,11 @@
       },
       "article": "",
       "description": "A free puzzle game of twenty small mazes, each one built around its own rule that you have to figure out.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Proof is the Godot tag on the developer's itch.io page. A developer statement would be stronger. Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2570630/",
         "https://fleb.itch.io/20-small-mazes"
-      ]
-    },
-    {
-      "id": "megaloot",
-      "name": "Megaloot",
-      "steam_appid": 2440380,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2440380/85b1a84ce7148e63efb4ecdc48de6db2705f0150/capsule_231x87.jpg?t=1794244858",
-      "release_date": "2024-08-30",
-      "status": "released",
-      "developers": [
-        {
-          "name": "axilirate",
-          "url": "https://store.steampowered.com/search/?developer=axilirate"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "Ravenage Games",
-          "url": "https://store.steampowered.com/search/?publisher=Ravenage%20Games"
-        },
-        {
-          "name": "Sidekick Publishing",
-          "url": "https://store.steampowered.com/search/?publisher=Sidekick%20Publishing"
-        }
-      ],
-      "genres": [
-        "roguelike",
-        "inventory"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "reviews": {
-        "total": 3813,
-        "positive_pct": 71,
-        "url": "https://steamdb.info/app/2440380/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/2440380/",
-        "itch": "https://axilirate.itch.io/megaloot"
-      },
-      "godot_proof": {
-        "url": "https://axilirate.itch.io/megaloot",
-        "type": "store_page"
-      },
-      "article": "",
-      "description": "An inventory management roguelike RPG where each run starts from nothing and you shape a build entirely from the loot you choose to keep.",
-      "last_checked": "2026-11-14",
-      "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/2440380/",
-        "https://axilirate.itch.io/megaloot"
-      ]
-    },
-    {
-      "id": "pratfall",
-      "name": "Pratfall",
-      "steam_appid": 4244510,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244510/e50e78b2fa42aae2370ac4162668387a1e434013/capsule_231x87.jpg?t=1793009009",
-      "release_date": "2026-04-20",
-      "status": "released",
-      "developers": [
-        {
-          "name": "Quad Head",
-          "url": "https://store.steampowered.com/search/?developer=Quad%20Head"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "Quad Head",
-          "url": "https://store.steampowered.com/search/?publisher=Quad%20Head"
-        }
-      ],
-      "genres": [
-        "co-op",
-        "platformer"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "reviews": {
-        "total": 3138,
-        "positive_pct": 89,
-        "url": "https://steamdb.info/app/4244510/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/4244510/"
-      },
-      "godot_proof": {
-        "url": "https://godotengine.org/showcase/pratfall/",
-        "type": "official_showcase"
-      },
-      "article": "",
-      "description": "A co-op game for groups where players fall, dig and blow their way down a trap filled cave to find a lost dog.",
-      "last_checked": "2026-11-14",
-      "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/4244510/",
-        "https://godotengine.org/showcase/pratfall/"
       ]
     },
     {
@@ -2010,7 +2498,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 3008,
+        "total": 3055,
         "positive_pct": 98,
         "url": "https://steamdb.info/app/3775050/charts/"
       },
@@ -2036,72 +2524,11 @@
       },
       "article": "",
       "description": "A short free game from Blender Studio where you play a big dog leading a small child through a snowy forest.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3775050/",
         "https://godotengine.org/showcase/dogwalk/"
-      ]
-    },
-    {
-      "id": "endoparasitic",
-      "name": "Endoparasitic",
-      "steam_appid": 2124780,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124780/capsule_231x87.jpg?t=1794281617",
-      "release_date": "2022-10-24",
-      "status": "released",
-      "developers": [
-        {
-          "name": "Miziziziz",
-          "url": "https://store.steampowered.com/search/?developer=Miziziziz"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "Deep Root Interactive",
-          "url": "https://store.steampowered.com/search/?publisher=Deep%20Root%20Interactive"
-        }
-      ],
-      "genres": [
-        "horror",
-        "action"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "reviews": {
-        "total": 2972,
-        "positive_pct": 93,
-        "url": "https://steamdb.info/app/2124780/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/2124780/",
-        "itch": "https://nartier.itch.io/endoparasitic"
-      },
-      "godot_proof": {
-        "url": "https://godotengine.org/showcase/endoparasitic/",
-        "type": "official_showcase"
-      },
-      "article": "",
-      "description": "A horror action game where a badly injured scientist drags himself through an infested research lab, using syringes to stay alive.",
-      "last_checked": "2026-11-14",
-      "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/2124780/",
-        "https://godotengine.org/showcase/endoparasitic/"
       ]
     },
     {
@@ -2137,7 +2564,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 2905,
+        "total": 2938,
         "positive_pct": 92,
         "url": "https://steamdb.info/app/846030/charts/"
       },
@@ -2162,7 +2589,7 @@
       },
       "article": "",
       "description": "A physics driven space mining sim set in the rings of Saturn, where you manage your ship, crew and equipment while chasing profit.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2019-08-12. Release date shows the 1.0 date. Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/846030/",
@@ -2173,7 +2600,7 @@
       "id": "organized-inside",
       "name": "Organized Inside",
       "steam_appid": 3609750,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609750/1b365dd036c8603b55c1b9d5a82e2e8cf86379e9/capsule_231x87.jpg?t=1766574795",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3609750/1b365dd036c8603b55c1b9d5a82e2e8cf86379e9/capsule_231x87.jpg?t=1796490482",
       "release_date": "2025-11-20",
       "status": "released",
       "developers": [
@@ -2197,7 +2624,7 @@
         "macOS"
       ],
       "reviews": {
-        "total": 2097,
+        "total": 2187,
         "positive_pct": 94,
         "url": "https://steamdb.info/app/3609750/charts/"
       },
@@ -2221,7 +2648,7 @@
       },
       "article": "",
       "description": "A calm tidying game about a cat, where sorting household items into their places also tells a story about growing up.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3609750/",
@@ -2232,7 +2659,7 @@
       "id": "gourdlets",
       "name": "Gourdlets",
       "steam_appid": 2013730,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013730/capsule_231x87.jpg?t=1793279288",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2013730/capsule_231x87.jpg?t=1797347090",
       "release_date": "2024-08-15",
       "status": "released",
       "developers": [
@@ -2262,7 +2689,7 @@
       ],
       "reviews": {
         "total": 1972,
-        "positive_pct": 92,
+        "positive_pct": 91,
         "url": "https://steamdb.info/app/2013730/charts/"
       },
       "time_to_beat": {
@@ -2286,7 +2713,7 @@
       },
       "article": "",
       "description": "A relaxed town building sandbox for small vegetable people, with no goals or score, playable full screen or along the bottom of your screen.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2013730/",
@@ -2297,7 +2724,7 @@
       "id": "city-game-studio",
       "name": "City Game Studio: Your Game Dev Adventure Begins",
       "steam_appid": 726840,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/8d974e36218e7826fa9754381a339e93306c717c/capsule_231x87_alt_assets_18.jpg?t=1789984751",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/726840/081df7b53b33520a6e04ccbcc408c0c6d0445cef/capsule_231x87.jpg?t=1797850608",
       "release_date": "2021-08-24",
       "status": "released",
       "developers": [
@@ -2322,8 +2749,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 1816,
-        "positive_pct": 91,
+        "total": 1891,
+        "positive_pct": 92,
         "url": "https://steamdb.info/app/726840/charts/"
       },
       "time_to_beat": {
@@ -2348,7 +2775,7 @@
       },
       "article": "",
       "description": "A business sim where you run a game studio from 1976 onward, designing games and consoles and growing the company over decades.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2019-02-21. Release date shows the 1.0 date. Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/726840/",
@@ -2388,7 +2815,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 1758,
+        "total": 2053,
         "positive_pct": 99,
         "url": "https://steamdb.info/app/3599690/charts/"
       },
@@ -2412,7 +2839,7 @@
       },
       "article": "",
       "description": "A playful 3D adventure where a raccoon explores small connected worlds and steals anything that is not nailed down.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3599690/",
@@ -2423,7 +2850,7 @@
       "id": "antivirus-survivors-2003-professional",
       "name": "Antivirus Survivors 2003 Professional",
       "steam_appid": 3832490,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3832490/320c5c297cc1c4b3369ecd89d4f8c50411fac8e2/capsule_231x87.jpg?t=1794075659",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3832490/3f005fe97af74d60d741d22cd930745790b56722/capsule_231x87_alt_assets_0.jpg?t=1797262564",
       "release_date": "2026-09-28",
       "status": "released",
       "developers": [
@@ -2448,8 +2875,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 1558,
-        "positive_pct": 97,
+        "total": 2204,
+        "positive_pct": 98,
         "url": "https://steamdb.info/app/3832490/charts/"
       },
       "time_to_beat": {
@@ -2472,7 +2899,7 @@
       },
       "article": "",
       "description": "A survivors-like auto shooter set inside an early 2000s family PC, fighting viruses with weapons themed around old desktop software.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3832490/",
@@ -2483,7 +2910,7 @@
       "id": "pronoun-palace",
       "name": "Pronoun Palace",
       "steam_appid": 3618850,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618850/2d39346926587661409d6d6ba6c2b984a4f9a843/capsule_231x87.jpg?t=1785370136",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618850/2d39346926587661409d6d6ba6c2b984a4f9a843/capsule_231x87.jpg?t=1795676861",
       "release_date": "2026-06-04",
       "status": "released",
       "developers": [
@@ -2516,8 +2943,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 1462,
-        "positive_pct": 98,
+        "total": 1964,
+        "positive_pct": 99,
         "url": "https://steamdb.info/app/3618850/charts/"
       },
       "time_to_beat": {
@@ -2540,7 +2967,7 @@
       },
       "article": "",
       "description": "A word spelling roguelike where you build words from letter tiles and use spells to modify them while fighting a dystopian government.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3618850/",
@@ -2576,7 +3003,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 1361,
+        "total": 1386,
         "positive_pct": 98,
         "url": "https://steamdb.info/app/3445580/charts/"
       },
@@ -2600,7 +3027,7 @@
       },
       "article": "",
       "description": "A puzzle platformer where you steer two characters at the same time, one with each hand, through levels built for both.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3445580/",
@@ -2611,7 +3038,7 @@
       "id": "my-card-is-better-than-your-card",
       "name": "My Card Is Better Than Your Card!",
       "steam_appid": 3617620,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3617620/d52a89be864d43e54655f21c8c892b7d3e524f5b/capsule_231x87.jpg?t=1792684010",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3617620/d52a89be864d43e54655f21c8c892b7d3e524f5b/capsule_231x87.jpg?t=1796388807",
       "release_date": "2025-10-06",
       "status": "early_access",
       "developers": [
@@ -2635,8 +3062,8 @@
         "macOS"
       ],
       "reviews": {
-        "total": 1274,
-        "positive_pct": 94,
+        "total": 1338,
+        "positive_pct": 93,
         "url": "https://steamdb.info/app/3617620/charts/"
       },
       "time_to_beat": {
@@ -2659,7 +3086,7 @@
       },
       "article": "",
       "description": "A roguelike deckbuilder set on a playground where you design your own cards with stickers and win tug of war battles.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3617620/",
@@ -2700,7 +3127,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 1088,
+        "total": 1094,
         "positive_pct": 75,
         "url": "https://steamdb.info/app/1713810/charts/"
       },
@@ -2725,7 +3152,7 @@
       },
       "article": "",
       "description": "A top-down shooter with base building and tower defense, set in destructible caves you dig through to find a valuable resource.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2022-04-13. Release date shows the 1.0 date. Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1713810/",
@@ -2759,7 +3186,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 1058,
+        "total": 1057,
         "positive_pct": 83,
         "url": "https://steamdb.info/app/1707650/charts/"
       },
@@ -2783,7 +3210,7 @@
       },
       "article": "",
       "description": "A turn-based gladiator RPG with character building, absurd humor and online multiplayer arena fights.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Early access start: 2022-05-27. Release date shows the 1.0 date. Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1707650/",
@@ -2823,7 +3250,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 1044,
+        "total": 1066,
         "positive_pct": 93,
         "url": "https://steamdb.info/app/2159270/charts/"
       },
@@ -2847,7 +3274,7 @@
       },
       "article": "",
       "description": "A 16-bit style JRPG set in a fantasy world made of garbage, led by a knight who is also a trash can.",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-28",
       "notes": "Other stores (consoles, Epic, mobile) not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2159270/",
@@ -3002,7 +3429,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 5961,
+        "total": 5970,
         "positive_pct": 93,
         "url": "https://steamdb.info/app/1109570/charts/"
       },
@@ -3026,7 +3453,7 @@
       },
       "article": "",
       "description": "A puzzle adventure played with text: you control the word \"I\" and delete or move words to change what sentences mean.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1109570/",
@@ -3060,7 +3487,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 3782,
+        "total": 3781,
         "positive_pct": 89,
         "url": "https://steamdb.info/app/1191840/charts/"
       },
@@ -3084,7 +3511,7 @@
       },
       "article": "",
       "description": "A roguelike auto battler where you collect and evolve magical creatures, each with its own talents and skills.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet. Early access: 2020-03-30.",
       "sources": [
         "https://store.steampowered.com/app/1191840/",
@@ -3120,7 +3547,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 11132,
+        "total": 11152,
         "positive_pct": 97,
         "url": "https://steamdb.info/app/1369320/charts/"
       },
@@ -3145,7 +3572,7 @@
       },
       "article": "",
       "description": "A free cozy focus app: set yourself a goal and work while a calm cottage scene plays, with no game to distract you.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/1369320/",
@@ -3184,8 +3611,8 @@
         "macOS"
       ],
       "reviews": {
-        "total": 1839,
-        "positive_pct": 88,
+        "total": 2111,
+        "positive_pct": 89,
         "url": "https://steamdb.info/app/2211170/charts/"
       },
       "time_to_beat": {
@@ -3208,7 +3635,7 @@
       },
       "article": "",
       "description": "A co-op game about laying track in front of a moving train through procedurally generated worlds, with bosses, upgrades and a level editor.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet. Early access: 2024-11-07.",
       "sources": [
         "https://store.steampowered.com/app/2211170/",
@@ -3216,70 +3643,10 @@
       ]
     },
     {
-      "id": "dungeons-and-degenerate-gamblers",
-      "name": "Dungeons & Degenerate Gamblers",
-      "steam_appid": 2400510,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400510/capsule_231x87.jpg?t=1793807090",
-      "release_date": "2024-08-08",
-      "status": "released",
-      "developers": [
-        {
-          "name": "Purple Moss Collectors",
-          "url": "https://store.steampowered.com/search/?developer=Purple%20Moss%20Collectors"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "Yogscast Games",
-          "url": "https://store.steampowered.com/search/?publisher=Yogscast%20Games"
-        }
-      ],
-      "genres": [
-        "roguelike",
-        "deckbuilder"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "reviews": {
-        "total": 3081,
-        "positive_pct": 81,
-        "url": "https://steamdb.info/app/2400510/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/2400510/"
-      },
-      "godot_proof": {
-        "url": "https://steamdb.info/app/2400510/",
-        "type": "steamdb_tech"
-      },
-      "article": "",
-      "description": "A blackjack roguelike where you build a deck of odd cards, from tarot to business cards, and beat gamblers in a seedy tavern.",
-      "last_checked": "2026-11-16",
-      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/2400510/",
-        "https://steamdb.info/tech/Engine/Godot/"
-      ]
-    },
-    {
       "id": "unnamed-space-idle",
       "name": "Unnamed Space Idle",
       "steam_appid": 2471100,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2471100/capsule_231x87.jpg?t=1779836289",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2471100/capsule_231x87.jpg?t=1795723525",
       "release_date": "2023-07-27",
       "status": "early_access",
       "developers": [
@@ -3303,7 +3670,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 4607,
+        "total": 4768,
         "positive_pct": 92,
         "url": "https://steamdb.info/app/2471100/charts/"
       },
@@ -3328,7 +3695,7 @@
       },
       "article": "",
       "description": "A long free sci-fi idle game where your ship fights endless alien waves and you unlock new weapons and systems to grow stronger.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/2471100/",
@@ -3336,126 +3703,10 @@
       ]
     },
     {
-      "id": "ballionaire",
-      "name": "Ballionaire",
-      "steam_appid": 2667120,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2667120/c2e9a5970105d5babc0c0ad6e80f57d533d880d2/capsule_231x87.jpg?t=1792068138",
-      "release_date": "2024-12-10",
-      "status": "released",
-      "developers": [
-        {
-          "name": "newobject",
-          "url": "https://store.steampowered.com/search/?developer=newobject"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "Raw Fury",
-          "url": "https://store.steampowered.com/search/?publisher=Raw%20Fury"
-        }
-      ],
-      "genres": [
-        "roguelike"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "reviews": {
-        "total": 2432,
-        "positive_pct": 85,
-        "url": "https://steamdb.info/app/2667120/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/2667120/"
-      },
-      "godot_proof": {
-        "url": "https://steamdb.info/app/2667120/",
-        "type": "steamdb_tech"
-      },
-      "article": "",
-      "description": "A physics roguelike where balls drop through a board of triggers and you place pieces to build combos that pay out more money each round.",
-      "last_checked": "2026-11-16",
-      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/2667120/",
-        "https://steamdb.info/tech/Engine/Godot/"
-      ]
-    },
-    {
-      "id": "the-rise-of-the-golden-idol",
-      "name": "The Rise of the Golden Idol",
-      "steam_appid": 2716400,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716400/6e347e6dc24a715af7e06265d3ee2664e8067aab/capsule_231x87.jpg?t=1782893698",
-      "release_date": "2024-11-12",
-      "status": "released",
-      "developers": [
-        {
-          "name": "Color Gray Games",
-          "url": "https://store.steampowered.com/search/?developer=Color%20Gray%20Games"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "Playstack",
-          "url": "https://store.steampowered.com/search/?publisher=Playstack"
-        }
-      ],
-      "genres": [
-        "detective",
-        "puzzle"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS"
-      ],
-      "reviews": {
-        "total": 3863,
-        "positive_pct": 92,
-        "url": "https://steamdb.info/app/2716400/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/2716400/"
-      },
-      "godot_proof": {
-        "url": "https://steamdb.info/app/2716400/",
-        "type": "steamdb_tech"
-      },
-      "article": "",
-      "description": "The standalone sequel to The Case of the Golden Idol: solve 20 cases set in the 1970s by studying frozen scenes and working out who did what.",
-      "last_checked": "2026-11-16",
-      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/2716400/",
-        "https://steamdb.info/tech/Engine/Godot/"
-      ]
-    },
-    {
       "id": "i-am-legion-stand-survivors",
       "name": "I Am Legion: Stand Survivors",
       "steam_appid": 3109580,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3109580/87d2d2652e97e147ec629e96c1e5eaf51a7f36c1/capsule_231x87.jpg?t=1794484295",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3109580/87d2d2652e97e147ec629e96c1e5eaf51a7f36c1/capsule_231x87.jpg?t=1797393823",
       "release_date": "2025-03-07",
       "status": "released",
       "developers": [
@@ -3478,7 +3729,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 2474,
+        "total": 2492,
         "positive_pct": 82,
         "url": "https://steamdb.info/app/3109580/charts/"
       },
@@ -3502,7 +3753,7 @@
       },
       "article": "",
       "description": "A survivors-like action game where you summon fighting spirits, merge and upgrade them, and mine and forge gear between runs.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3109580/",
@@ -3513,7 +3764,7 @@
       "id": "coal-llc",
       "name": "Coal LLC",
       "steam_appid": 3361510,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361510/9b605f6a40350ecc697eea9c113e554e424536ee/capsule_231x87.jpg?t=1776327387",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3361510/9b605f6a40350ecc697eea9c113e554e424536ee/capsule_231x87.jpg?t=1796998697",
       "release_date": "2025-09-12",
       "status": "released",
       "developers": [
@@ -3537,7 +3788,7 @@
         "macOS"
       ],
       "reviews": {
-        "total": 1397,
+        "total": 1428,
         "positive_pct": 92,
         "url": "https://steamdb.info/app/3361510/charts/"
       },
@@ -3561,7 +3812,7 @@
       },
       "article": "",
       "description": "A mining game where you meet growing coal quotas with stranger and stranger methods, with a peaceful mode for mining at your own pace.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3361510/",
@@ -3594,8 +3845,8 @@
         "Windows"
       ],
       "reviews": {
-        "total": 2221,
-        "positive_pct": 88,
+        "total": 2704,
+        "positive_pct": 90,
         "url": "https://steamdb.info/app/3376250/charts/"
       },
       "time_to_beat": {
@@ -3618,7 +3869,7 @@
       },
       "article": "",
       "description": "A multiplayer pool game for up to four players where each shot can knock someone out, roulette style, until one player is left.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet. Early access: 2025-01-14.",
       "sources": [
         "https://store.steampowered.com/app/3376250/",
@@ -3629,7 +3880,7 @@
       "id": "overlooting",
       "name": "Overlooting",
       "steam_appid": 3410180,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/7bdf4a8c9ad38df9b43384154da9e2c1c63fc146/capsule_231x87_alt_assets_1.jpg?t=1791486348",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3410180/0777745b89bf31ec4c4a10262775f9f9cac83ecb/capsule_231x87.jpg?t=1795025802",
       "release_date": "2025-09-01",
       "status": "released",
       "developers": [
@@ -3652,7 +3903,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 1426,
+        "total": 1436,
         "positive_pct": 80,
         "url": "https://steamdb.info/app/3410180/charts/"
       },
@@ -3676,7 +3927,7 @@
       },
       "article": "",
       "description": "An inventory management roguelike with a skill tree that changes every run, where combining equipment builds the setup you need to beat bosses.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3410180/",
@@ -3711,8 +3962,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 4731,
-        "positive_pct": 88,
+        "total": 4867,
+        "positive_pct": 87,
         "url": "https://steamdb.info/app/3431040/charts/"
       },
       "time_to_beat": {
@@ -3735,131 +3986,10 @@
       },
       "article": "",
       "description": "A horror game set in 1955 where you work as a doorman and check visitors and their papers to keep doppelgangers out of the building.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet. Sensor Tower slug thats-not-my-neighbor not found (2026-12-07).",
       "sources": [
         "https://store.steampowered.com/app/3431040/",
-        "https://steamdb.info/tech/Engine/Godot/"
-      ]
-    },
-    {
-      "id": "cornerpond",
-      "name": "Cornerpond",
-      "steam_appid": 3454590,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3454590/2475bf10d56643793415ec8db9d8cb51156ecb98/capsule_231x87.jpg?t=1745247733",
-      "release_date": "2025-04-21",
-      "status": "released",
-      "developers": [
-        {
-          "name": "foolsroom",
-          "url": "https://store.steampowered.com/search/?developer=foolsroom"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "foolsroom",
-          "url": "https://store.steampowered.com/search/?publisher=foolsroom"
-        }
-      ],
-      "genres": [
-        "idle",
-        "cozy"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "reviews": {
-        "total": 2599,
-        "positive_pct": 97,
-        "url": "https://steamdb.info/app/3454590/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/3454590/"
-      },
-      "godot_proof": {
-        "url": "https://steamdb.info/app/3454590/",
-        "type": "steamdb_tech"
-      },
-      "article": "",
-      "description": "An idle fishing game that sits in a corner of your screen, letting you catch rare fish and buy upgrades while you do other things.",
-      "last_checked": "2026-11-16",
-      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/3454590/",
-        "https://steamdb.info/tech/Engine/Godot/"
-      ]
-    },
-    {
-      "id": "horripilant",
-      "name": "Horripilant",
-      "steam_appid": 3525970,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3525970/e82831e316f57878e0edd22f8731da17f8091f64/capsule_231x87.jpg?t=1781276819",
-      "release_date": "2026-02-20",
-      "status": "released",
-      "developers": [
-        {
-          "name": "Alexandre Declos ",
-          "url": "https://store.steampowered.com/search/?developer=Alexandre%20Declos%20"
-        },
-        {
-          "name": "Pas Game Studio",
-          "url": "https://store.steampowered.com/search/?developer=Pas%20Game%20Studio"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "Black Lantern Collective",
-          "url": "https://store.steampowered.com/search/?publisher=Black%20Lantern%20Collective"
-        }
-      ],
-      "genres": [
-        "idle",
-        "horror"
-      ],
-      "platforms": [
-        "Windows",
-        "Linux"
-      ],
-      "reviews": {
-        "total": 3172,
-        "positive_pct": 92,
-        "url": "https://steamdb.info/app/3525970/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/3525970/"
-      },
-      "godot_proof": {
-        "url": "https://steamdb.info/app/3525970/",
-        "type": "steamdb_tech"
-      },
-      "article": "",
-      "description": "A dark idle incremental dungeon crawler set in a forgotten underworld, where you keep growing stronger until you can face a god.",
-      "last_checked": "2026-11-16",
-      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/3525970/",
         "https://steamdb.info/tech/Engine/Godot/"
       ]
     },
@@ -3891,7 +4021,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 9000,
+        "total": 9213,
         "positive_pct": 91,
         "url": "https://steamdb.info/app/3606890/charts/"
       },
@@ -3916,76 +4046,10 @@
       },
       "article": "",
       "description": "A free management game where you build a computer system out of linked nodes that download, process and upload files, then tune it to run faster.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3606890/",
-        "https://steamdb.info/tech/Engine/Godot/"
-      ]
-    },
-    {
-      "id": "gamblers-table",
-      "name": "Gamblers Table",
-      "steam_appid": 3618390,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618390/a124031054ec59b4ee9056921cfd77f28b048e03/capsule_231x87.jpg?t=1793358155",
-      "release_date": "2026-01-11",
-      "status": "released",
-      "developers": [
-        {
-          "name": "greenpixels",
-          "url": "https://store.steampowered.com/search/?developer=greenpixels"
-        },
-        {
-          "name": "Bossforge",
-          "url": "https://store.steampowered.com/search/?developer=Bossforge"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "greenpixels",
-          "url": "https://store.steampowered.com/search/?publisher=greenpixels"
-        },
-        {
-          "name": "Bossforge",
-          "url": "https://store.steampowered.com/search/?publisher=Bossforge"
-        }
-      ],
-      "genres": [
-        "idle"
-      ],
-      "platforms": [
-        "Windows",
-        "Linux"
-      ],
-      "reviews": {
-        "total": 3159,
-        "positive_pct": 74,
-        "url": "https://steamdb.info/app/3618390/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/3618390/"
-      },
-      "godot_proof": {
-        "url": "https://steamdb.info/app/3618390/",
-        "type": "steamdb_tech"
-      },
-      "article": "",
-      "description": "An incremental game about flipping coins for money, buying better coins and hiring helpers that automate the flipping for you.",
-      "last_checked": "2026-11-16",
-      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/3618390/",
         "https://steamdb.info/tech/Engine/Godot/"
       ]
     },
@@ -4018,7 +4082,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 2903,
+        "total": 2957,
         "positive_pct": 91,
         "url": "https://steamdb.info/app/3628960/charts/"
       },
@@ -4043,7 +4107,7 @@
       },
       "article": "",
       "description": "A free creature collector RPG that revives the Miscrits series: catch hundreds of creatures, evolve them and battle other players online.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/3628960/",
@@ -4051,74 +4115,10 @@
       ]
     },
     {
-      "id": "a-game-about-feeding-a-black-hole",
-      "name": "A Game About Feeding A Black Hole",
-      "steam_appid": 3694480,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694480/1f36c4af76ec3bce175e9f2ec8941742e3a9a838/capsule_231x87.jpg?t=1787881131",
-      "release_date": "2025-12-15",
-      "status": "released",
-      "developers": [
-        {
-          "name": "Aarimous",
-          "url": "https://store.steampowered.com/search/?developer=Aarimous"
-        },
-        {
-          "name": "Thornity",
-          "url": "https://store.steampowered.com/search/?developer=Thornity"
-        }
-      ],
-      "publishers": [
-        {
-          "name": "Aarimous and Thornity",
-          "url": "https://store.steampowered.com/search/?publisher=Aarimous%20and%20Thornity"
-        }
-      ],
-      "genres": [
-        "idle",
-        "space"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "reviews": {
-        "total": 3611,
-        "positive_pct": 87,
-        "url": "https://steamdb.info/app/3694480/charts/"
-      },
-      "time_to_beat": {
-        "hours_min": null,
-        "hours_max": null,
-        "url": "",
-        "source": ""
-      },
-      "revenue": {
-        "usd": null,
-        "url": "",
-        "source": ""
-      },
-      "stores": {
-        "steam": "https://store.steampowered.com/app/3694480/"
-      },
-      "godot_proof": {
-        "url": "https://steamdb.info/app/3694480/",
-        "type": "steamdb_tech"
-      },
-      "article": "",
-      "description": "A short incremental game where you destroy asteroids, planets and stars to feed their matter to a black hole.",
-      "last_checked": "2026-11-16",
-      "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
-      "sources": [
-        "https://store.steampowered.com/app/3694480/",
-        "https://steamdb.info/tech/Engine/Godot/"
-      ]
-    },
-    {
       "id": "project-pitt",
       "name": "Project P.I.T.T.",
       "steam_appid": 4026250,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026250/5f126997a54b8b733bb4d5671229b3d83bb1be7e/capsule_231x87.jpg?t=1790073225",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026250/5f126997a54b8b733bb4d5671229b3d83bb1be7e/capsule_231x87.jpg?t=1795784164",
       "release_date": "2026-08-19",
       "status": "released",
       "developers": [
@@ -4143,8 +4143,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 1190,
-        "positive_pct": 78,
+        "total": 1435,
+        "positive_pct": 81,
         "url": "https://steamdb.info/app/4026250/charts/"
       },
       "time_to_beat": {
@@ -4167,7 +4167,7 @@
       },
       "article": "",
       "description": "A first-person physics sandbox with a PSX look where you build contraptions to feed rubber ducks to a growing corporate void.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/4026250/",
@@ -4201,8 +4201,8 @@
         "Windows"
       ],
       "reviews": {
-        "total": 2067,
-        "positive_pct": 94,
+        "total": 2220,
+        "positive_pct": 93,
         "url": "https://steamdb.info/app/4297840/charts/"
       },
       "time_to_beat": {
@@ -4225,7 +4225,7 @@
       },
       "article": "",
       "description": "An incremental mining game where you dig through 8 layers, smelt ore and unlock abilities on the way to the bottom.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/4297840/",
@@ -4264,8 +4264,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 2391,
-        "positive_pct": 79,
+        "total": 2587,
+        "positive_pct": 80,
         "url": "https://steamdb.info/app/4315040/charts/"
       },
       "time_to_beat": {
@@ -4288,7 +4288,7 @@
       },
       "article": "",
       "description": "A medieval incremental city builder: grow a campfire into a kingdom by managing resources, researching technology and passing laws.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/4315040/",
@@ -4322,7 +4322,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 1002,
+        "total": 1107,
         "positive_pct": 91,
         "url": "https://steamdb.info/app/4529120/charts/"
       },
@@ -4346,7 +4346,7 @@
       },
       "article": "",
       "description": "A dark fairy tale clicker and idle game where Alice wakes in a strange mansion and restores its rooms one by one to find a way out.",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection, not a developer statement. Other stores not checked yet.",
       "sources": [
         "https://store.steampowered.com/app/4529120/",
@@ -4357,7 +4357,7 @@
       "id": "ardhan",
       "name": "Ardhan",
       "steam_appid": 5391500,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391500/28e3ae9b1260e51299e30bc178d7e948a0889d5e/capsule_231x87.jpg?t=1795231176",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391500/28e3ae9b1260e51299e30bc178d7e948a0889d5e/capsule_231x87.jpg?t=1798092563",
       "release_date": "2026-10-26",
       "status": "released",
       "developers": [
@@ -4382,8 +4382,8 @@
         "Android"
       ],
       "reviews": {
-        "total": 7,
-        "positive_pct": 71,
+        "total": 15,
+        "positive_pct": 66,
         "url": "https://steamdb.info/app/5391500/charts/"
       },
       "time_to_beat": {
@@ -4409,7 +4409,7 @@
       },
       "article": "",
       "description": "A free solo-made roguelike deckbuilder played on a board where you can see the rival's next moves, with 12 factions and six acts of branching maps.",
-      "last_checked": "2026-11-23",
+      "last_checked": "2026-12-28",
       "notes": "Godot proof is SteamDB engine detection (checked by Alihan); the developer also says Godot by email. Added below the 1,000 review bar at Alihan's request after a developer submission on 2026-11-23. iOS and Mac versions announced as coming soon in the press kit.",
       "sources": [
         "https://store.steampowered.com/app/5391500/",
@@ -4474,7 +4474,7 @@
       },
       "article": "",
       "description": "A 2D action platformer where a blue creature fights through traps, monsters and large bosses in a strange labyrinth world.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/771420/",
@@ -4533,7 +4533,7 @@
       },
       "article": "",
       "description": "A strategy game of diplomacy and war in the atomic age, where you protect allies and push rivals without starting a war nobody can win.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/951670/",
@@ -4604,7 +4604,7 @@
       },
       "article": "",
       "description": "A top-down action adventure in the Zelda style, where an old killer and his AI explore a surreal world full of weapons, abilities and boss fights.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/975150/",
@@ -4639,7 +4639,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 489,
+        "total": 490,
         "positive_pct": 75,
         "url": "https://steamdb.info/app/1145340/charts/"
       },
@@ -4663,7 +4663,7 @@
       },
       "article": "",
       "description": "A political strategy game where you appoint ministers, pass reforms and try to rebuild a fictional country before the next election replaces you.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/1145340/",
@@ -4699,7 +4699,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 971,
+        "total": 974,
         "positive_pct": 93,
         "url": "https://steamdb.info/app/1249480/charts/"
       },
@@ -4724,7 +4724,7 @@
       },
       "article": "",
       "description": "A fast low-poly 3D rail shooter inspired by early 90s console classics, where you fly through star systems fighting a terrorist group.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/1249480/",
@@ -4784,7 +4784,7 @@
       },
       "article": "",
       "description": "A mining game set on a procedurally generated alien planet: dig and blast through the ground, extract resources and sell them to upgrade.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/1392650/",
@@ -4821,7 +4821,7 @@
         "PlayStation"
       ],
       "reviews": {
-        "total": 302,
+        "total": 303,
         "positive_pct": 93,
         "url": "https://steamdb.info/app/1626620/charts/"
       },
@@ -4846,7 +4846,7 @@
       },
       "article": "",
       "description": "A hand-drawn adventure about saving a puppy and travelling with it through an enchanted forest, solving puzzles and avoiding hunters.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/1626620/",
@@ -4909,7 +4909,7 @@
       },
       "article": "",
       "description": "A settlement-building strategy game with a detailed ecosystem simulation, where animals and plants react to how your villagers expand and trade.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page. Early access: 2024-04-02.",
       "sources": [
         "https://store.steampowered.com/app/1733110/",
@@ -4970,7 +4970,7 @@
       },
       "article": "",
       "description": "A biopunk first-person shooter where you rip organs from enemies and install them in your own body to gain new powers.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/1762010/",
@@ -5029,7 +5029,7 @@
       },
       "article": "",
       "description": "A roguelite shoot em up built on the classic invaders formula, with upgrades that change each run.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/1863080/",
@@ -5090,7 +5090,7 @@
       },
       "article": "",
       "description": "A cozy frog collecting game where you restore a wetland, photograph frogs, play minigames and decorate the refuge.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/1978150/",
@@ -5149,7 +5149,7 @@
       },
       "article": "",
       "description": "A turn-based adventure where a bear collects cards for tactical battles that use physics, and solves environment puzzles across different biomes.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/2422210/",
@@ -5203,7 +5203,7 @@
         "Android"
       ],
       "reviews": {
-        "total": 372,
+        "total": 374,
         "positive_pct": 94,
         "url": "https://steamdb.info/app/2800900/charts/"
       },
@@ -5229,7 +5229,7 @@
       },
       "article": "",
       "description": "A tower defense game where you jump through a rift, fight off monsters with flexible tower loadouts and plunder their world.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/2800900/",
@@ -5295,7 +5295,7 @@
       },
       "article": "",
       "description": "A relaxing game about growing a pocket-sized garden inside a magical toy, trading plants for furniture and decorating, with no scores or timers.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/2812450/",
@@ -5354,7 +5354,7 @@
       },
       "article": "",
       "description": "A quiz game about spotting rhetorical fallacies in short arguments, built to train critical thinking.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/2847380/",
@@ -5365,7 +5365,7 @@
       "id": "burn-with-me",
       "name": "Burn With Me",
       "steam_appid": 2954010,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2954010/f7904a019b35ff7b85c3e1d3cd4071447dac0d2c/capsule_231x87.jpg?t=1795725367",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2954010/f7904a019b35ff7b85c3e1d3cd4071447dac0d2c/capsule_231x87.jpg?t=1796642096",
       "release_date": "2026-10-12",
       "status": "released",
       "developers": [
@@ -5390,7 +5390,7 @@
         "Linux"
       ],
       "reviews": {
-        "total": 455,
+        "total": 473,
         "positive_pct": 92,
         "url": "https://steamdb.info/app/2954010/charts/"
       },
@@ -5414,7 +5414,7 @@
       },
       "article": "",
       "description": "A story-driven deckbuilder with occult themes, where card position creates synergies and some cards are burned for good as you try to summon a personal demon.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/2954010/",
@@ -5448,7 +5448,7 @@
         "Windows"
       ],
       "reviews": {
-        "total": 279,
+        "total": 282,
         "positive_pct": 98,
         "url": "https://steamdb.info/app/2971960/charts/"
       },
@@ -5473,7 +5473,7 @@
       },
       "article": "",
       "description": "A free, gentle game about making friends at a summer camp, one conversation at a time, while exploring the beach and woods.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/2971960/",
@@ -5512,8 +5512,8 @@
         "Linux"
       ],
       "reviews": {
-        "total": 98,
-        "positive_pct": 73,
+        "total": 99,
+        "positive_pct": 72,
         "url": "https://steamdb.info/app/3052500/charts/"
       },
       "time_to_beat": {
@@ -5537,7 +5537,7 @@
       },
       "article": "",
       "description": "A push-your-luck puzzle roguelite where you plan moves carefully and take risks to keep the city of Coldridge alive.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/3052500/",
@@ -5571,8 +5571,8 @@
         "macOS"
       ],
       "reviews": {
-        "total": 178,
-        "positive_pct": 93,
+        "total": 180,
+        "positive_pct": 92,
         "url": "https://steamdb.info/app/3352300/charts/"
       },
       "time_to_beat": {
@@ -5596,7 +5596,7 @@
       },
       "article": "",
       "description": "A short puzzle adventure from the makers of A Monster's Expedition: explore a facility, avoid live electricity and repair a broken reactor.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/3352300/",
@@ -5630,7 +5630,7 @@
         "macOS"
       ],
       "reviews": {
-        "total": 88,
+        "total": 93,
         "positive_pct": 98,
         "url": "https://steamdb.info/app/3352310/charts/"
       },
@@ -5655,7 +5655,7 @@
       },
       "article": "",
       "description": "A puzzle game about steering a train through spooky levels so every monster passenger reaches its stop.",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-28",
       "notes": "Store links from the official Godot showcase page.",
       "sources": [
         "https://store.steampowered.com/app/3352310/",
@@ -5836,6 +5836,128 @@
       "sources": [
         "https://itunes.apple.com/lookup?id=6753197629&country=us",
         "https://godotengine.org/showcase/hazard-days-extraction-shooter/"
+      ]
+    },
+    {
+      "id": "wax-heads",
+      "name": "Wax Heads",
+      "steam_appid": 2769240,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769240/e2a0194d89717783bdc14ba7eef3acbb131c96cb/capsule_231x87.jpg?t=1793725604",
+      "release_date": "2026-05-05",
+      "status": "released",
+      "developers": [
+        {
+          "name": "Patattie Games",
+          "url": "https://store.steampowered.com/search/?developer=Patattie%20Games"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Curve Games",
+          "url": "https://store.steampowered.com/search/?publisher=Curve%20Games"
+        }
+      ],
+      "genres": [
+        "simulation",
+        "cozy",
+        "adventure"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "reviews": {
+        "total": 649,
+        "positive_pct": 96,
+        "url": "https://steamdb.info/app/2769240/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": null,
+        "url": "",
+        "source": ""
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/2769240/"
+      },
+      "godot_proof": {
+        "url": "https://www.creativebloq.com/3d/video-game-design/how-wax-heads-hand-drawn-cosy-punk-aesthetic-was-made-using-godot",
+        "type": "press"
+      },
+      "article": "",
+      "description": "A narrative sim about working in a struggling record store, where you talk with customers, work out their taste and find the right record for them.",
+      "last_checked": "2026-12-28",
+      "notes": "Below 1,000 reviews, added on request. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/2769240/",
+        "https://www.creativebloq.com/3d/video-game-design/how-wax-heads-hand-drawn-cosy-punk-aesthetic-was-made-using-godot"
+      ]
+    },
+    {
+      "id": "worlds-upon-the-wind",
+      "name": "Worlds Upon The Wind",
+      "steam_appid": 3640430,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640430/a759fb28579159d9480b75ec1d7bdbcf49eaa153/capsule_231x87.jpg?t=1797495755",
+      "release_date": "2026-07-23",
+      "status": "released",
+      "developers": [
+        {
+          "name": "Max Shawabkeh",
+          "url": "https://store.steampowered.com/search/?developer=Max%20Shawabkeh"
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Max Shawabkeh",
+          "url": "https://store.steampowered.com/search/?publisher=Max%20Shawabkeh"
+        }
+      ],
+      "genres": [
+        "deckbuilder",
+        "roguelite",
+        "strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "reviews": {
+        "total": 310,
+        "positive_pct": 98,
+        "url": "https://steamdb.info/app/3640430/charts/"
+      },
+      "time_to_beat": {
+        "hours_min": null,
+        "hours_max": null,
+        "url": "",
+        "source": ""
+      },
+      "revenue": {
+        "usd": null,
+        "url": "",
+        "source": ""
+      },
+      "stores": {
+        "steam": "https://store.steampowered.com/app/3640430/"
+      },
+      "godot_proof": {
+        "url": "https://www.gamingonlinux.com/2026/09/godot-game-worlds-upon-the-wind-source-code-released/",
+        "type": "press"
+      },
+      "article": "",
+      "description": "A calm roguelite deckbuilder styled after classical Japanese art, where your card choices rebuild a broken world and shape its communities over generations.",
+      "last_checked": "2026-12-28",
+      "notes": "Below 1,000 reviews, added on request. Other stores not checked yet.",
+      "sources": [
+        "https://store.steampowered.com/app/3640430/",
+        "https://www.gamingonlinux.com/2026/09/godot-game-worlds-upon-the-wind-source-code-released/"
       ]
     }
   ]
