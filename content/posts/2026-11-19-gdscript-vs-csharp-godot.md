@@ -13,7 +13,7 @@ updated: 2026-11-19
 
 **Pick GDScript if you are new to Godot or want to ship on the web. Pick C# if you already know it and only target desktop.** That is also what the official docs recommend: start with GDScript as a beginner, and use C# mainly if you already have experience with the language. Speed is rarely the deciding factor, because both run game logic fast enough and most heavy work happens in Godot's C++ core.
 
-This page is based on the official Godot 4.7 documentation (stable) and the Godot 4.8 beta 4 announcement. We did not run benchmarks for it.
+This page is based on the official Godot 4.7 documentation (stable) and the Godot 4.8 .NET requirement in the official docs. We did not run benchmarks for it.
 
 Last checked: 19 November 2026.
 
@@ -117,7 +117,7 @@ public void TakeDamage(int amount)
 | After changing exported variables | Shows up right away | Rebuild the project (Build button) to see new exports and signals |
 | Learning resources | Most tutorials and docs examples | Fewer, some doc pages still lack C# examples |
 
-The .NET build also runs GDScript, so you can switch later. Godot 4.8 raises the minimum .NET version from 8 to 10, so update the SDK before you try the [4.8 beta](/godot-4-8/).
+The .NET build also runs GDScript, so you can switch later. Godot 4.8 raises the minimum .NET version from 8 to 10, so update the SDK before you move to [Godot 4.8](/godot-4-8/).
 
 ## Is C# faster than GDScript?
 
@@ -198,6 +198,6 @@ The latest stable release. See [Godot versions and support status](/godot-versio
 - [Scripting languages (official docs)](https://docs.godotengine.org/en/stable/getting_started/step_by_step/scripting_languages.html)
 - [C# basics (official docs)](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_basics.html)
 - [FAQ: Which programming language is fastest? (official docs)](https://docs.godotengine.org/en/stable/about/faq.html)
-- [Dev snapshot: Godot 4.8 beta 4 (official, .NET 10 requirement)](https://godotengine.org/article/dev-snapshot-godot-4-8-beta-4/)
+- [C# basics in Godot 4.8 (official, .NET 10 requirement)](https://docs.godotengine.org/en/4.8/tutorials/scripting/c_sharp/c_sharp_basics.html)
 
 *Found an error? Use the [correction form](https://github.com/godotawesome/godotawesome.github.io/issues/new/choose).*

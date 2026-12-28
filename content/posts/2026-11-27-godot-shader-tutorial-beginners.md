@@ -12,7 +12,7 @@ hidden: false
 
 **A Godot 2D shader is a small text file that starts with `shader_type canvas_item;` and changes the color (or position) of every pixel a node draws.** You attach it through a ShaderMaterial on any Sprite2D, ColorRect or other CanvasItem. This page gives you five short shaders to copy: grayscale, hit flash, color gradient, circle or ring, and dissolve. It also shows the GDScript you need to drive them.
 
-Written for **Godot 4.7.2 stable**. Godot 4.8 is still in beta (beta 5, 24 November 2026), so nothing here targets 4.8. We wrote this guide from the [official Godot 4.7 shader docs](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html) and did not run these shaders for this page. Every API name links to its reference.
+Written for **Godot 4.7.2 stable**. [Godot 4.8](/godot-4-8/) came out later, on 10 December 2026, and we have not rechecked this page against it. We wrote this guide from the [official Godot 4.7 shader docs](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html) and did not run these shaders for this page. Every API name links to its reference.
 
 Last checked: 27 November 2026.
 
@@ -265,4 +265,4 @@ Source: [Converting GLSL to Godot shaders](https://docs.godotengine.org/en/4.7/t
 - [Upgrading from Godot 3 to Godot 4](https://docs.godotengine.org/en/4.7/tutorials/migrating/upgrading_to_godot_4.html)
 - [ShaderMaterial (4.7)](https://docs.godotengine.org/en/4.7/classes/class_shadermaterial.html) and [ShaderMaterial (3.6)](https://docs.godotengine.org/en/3.6/classes/class_shadermaterial.html)
 - [Tween](https://docs.godotengine.org/en/4.7/classes/class_tween.html), [Resource](https://docs.godotengine.org/en/4.7/classes/class_resource.html), [NoiseTexture2D](https://docs.godotengine.org/en/4.7/classes/class_noisetexture2d.html), [FastNoiseLite](https://docs.godotengine.org/en/4.7/classes/class_fastnoiselite.html)
-- [Godot download page (4.7.2 stable)](https://godotengine.org/download/windows/) and [preview builds (4.8 beta 5)](https://godotengine.org/download/preview/)
+- [Godot download archive (4.7.2 stable)](https://godotengine.org/download/archive/)

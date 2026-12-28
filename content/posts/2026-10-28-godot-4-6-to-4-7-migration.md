@@ -105,7 +105,7 @@ The stretch defaults are listed by the official guide for new projects.
 
 - [Godot 4.7 features](/godot-4-7-features/)
 - [Godot versions and support status](/godot-versions/)
-- [Godot 4.8 beta: what is new and what breaks](/godot-4-8/)
+- [Godot 4.8: what is new and what breaks](/godot-4-8/)
 
 ## FAQ
 

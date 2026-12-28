@@ -1,28 +1,28 @@
 ---
 layout: post
-title: "Godot Versions: Latest Stable, Release Dates and Support Status"
+title: "Latest Godot Version: 4.8 Stable, All Releases and Support"
 author: godotscribe
 categories: [ News and Updates ]
-tags: [Godot Versions, Release, Godot 4.7, Godot 4.8, Support]
+tags: [Godot Versions, Release, Godot 4.8, Godot 4.7, Support]
 image: assets/images/articles/godot-versions.png
-description: "Latest stable Godot is 4.7.2 and 4.8 is in beta 4. Every Godot 4 release with date, support status and what changed, so you know which version to use."
+description: "The latest Godot version is 4.8 (10 December 2026). Support for 4.5 has ended. See every Godot 4 release date and which version your project should use."
 featured: false
 hidden: false
-updated: 2026-11-19
+updated: 2026-12-28
 ---
 
-**The latest stable Godot version is 4.7.2** (released 18 August 2026). **Godot 4.8 is in beta** (beta 4 on 18 November 2026, possibly the last beta) and is not out yet. This page lists every Godot 4 release with its date and support status, and we update it with each new release.
+**The latest stable Godot version is 4.8**, released on 10 December 2026. Godot 4.7 (latest patch 4.7.2) still has full support, and support for Godot 4.5 has ended. This page lists every Godot 4 release with its date and support status, and we update it with each new release.
 
-Last checked: 19 November 2026.
+Last checked: 28 December 2026.
 
 ## 30-second answer
 
-- **New project:** use the latest stable, **Godot 4.7.2**
-- **Existing 4.7 or 4.6 project:** both branches have full support. Update to the latest patch of your branch (moving from 4.6 to 4.7? Read the [migration guide](/godot-4-6-to-4-7-migration/))
-- **Godot 4.5:** partial support (security and platform issues only)
-- **Godot 4.4 and older:** end of life
+- **New project:** use the latest stable, **Godot 4.8**
+- **Existing 4.7 project:** full support. Stay on 4.7.2 or read [what breaks in 4.8](/godot-4-8/) before you move
+- **Godot 4.6:** partial support (security and platform issues only). See the [4.6 to 4.7 migration guide](/godot-4-6-to-4-7-migration/)
+- **Godot 4.5 and older:** end of life
 - **Godot 3:** 3.6 is still supported as the long-term 3.x branch (latest is 3.6.3)
-- **Godot 4.8:** in beta, test it on a copy and read [our beta overview](/godot-4-8/)
+- **Godot 4.9:** in early development (dev 1), not for production
 
 ## Current versions and support status
 
@@ -30,10 +30,11 @@ Support status follows the official [release policy](https://docs.godotengine.or
 
 | Branch | Latest release | Date | Support |
 |---|---|---|---|
-| **4.8** | 4.8 beta 4 | 18 Nov 2026 | Pre-release, not for production |
-| **4.7** | 4.7.2 | 18 Aug 2026 | Full support (latest stable) |
-| **4.6** | 4.6.3 | 20 May 2026 | Full support |
-| **4.5** | 4.5.2 | 19 Mar 2026 | Partial support (security and platform issues) |
+| **4.9** | 4.9 dev 1 | 23 Dec 2026 | Development snapshot, not for production |
+| **4.8** | 4.8 | 10 Dec 2026 | Full support (latest stable) |
+| **4.7** | 4.7.2 | 18 Aug 2026 | Full support |
+| **4.6** | 4.6.3 | 20 May 2026 | Partial support (security and platform issues) |
+| **4.5** | 4.5.2 | 19 Mar 2026 | End of life |
 | **4.4** | 4.4.1 | 26 Mar 2025 | End of life |
 | **4.3** | 4.3 | 15 Aug 2024 | End of life |
 | **4.2** | 4.2.2 | 17 Apr 2024 | End of life |
@@ -55,15 +56,20 @@ Only the latest patch release of each branch is supported, so update to it befor
 | 4.5 | 15 September 2025 |
 | 4.6 | 26 January 2026 |
 | 4.7 | 18 June 2026 |
-| 4.8 | Not released yet (beta 1 on 15 October, beta 4 on 18 November 2026) |
+| 4.8 | 10 December 2026 |
 
-The release policy page estimates Godot 4.8 for the last quarter of 2026. There is no stable release date yet.
+The release policy page estimates Godot 4.9 for the second or third quarter of 2027.
 
 ## What each recent version added
 
-### Godot 4.8 (beta)
+### Godot 4.8
 
-New editor docks, a native `Trail3D` effect, rendering upgrades and some breaking changes, including a **.NET 10** requirement for the .NET build. Details: [Godot 4.8 beta: what's new and what breaks](/godot-4-8/).
+Details: [Godot 4.8 new features and breaking changes](/godot-4-8/).
+
+- **Editor:** the 2D, 3D and Script screens are docks you can float or close, experimental symbol renaming
+- **3D:** the `Trail3D` node, texture streaming, screen space contact shadows
+- **Android:** an SDK Manager that sets up the Android and Java SDKs
+- **C#:** .NET 10 is now the minimum
 
 ### Godot 4.7
 
@@ -101,12 +107,12 @@ Experimental Jolt Physics, typed dictionaries, a .NET 8 minimum, the embedded ga
 
 | Your situation | Suggested version |
 |---|---|
-| Starting a new project | Latest stable (4.7.2) |
-| Project on 4.7 or 4.6 | Stay on your branch and update to its latest patch |
-| Project on 4.5 | Plan a move to 4.6 or 4.7. Support is partial |
-| Project on 4.4 or older | Plan an upgrade, support has ended |
+| Starting a new project | Latest stable (4.8) |
+| Project on 4.7 | Stay on 4.7.2, or test 4.8 on a copy |
+| Project on 4.6 | Plan a move to 4.7 or 4.8. Support is partial |
+| Project on 4.5 or older | Plan an upgrade, support has ended |
 | Godot 3 project | 3.6 is supported, but consider the cost of a 4.x port before you decide |
-| You want to try new features | Test the 4.8 beta on a copy of your project |
+| You want to try new features | Test a 4.9 dev snapshot on a copy of your project |
 
 Patch releases are meant to be backward compatible. **Minor releases can include breaking changes**, so test your project before you upgrade and read the official migration guide.
 
@@ -121,22 +127,26 @@ Patch releases are meant to be backward compatible. **Minor releases can include
 ## FAQ
 
 ### What is the latest Godot version?
-The latest stable release is Godot 4.7.2 (18 August 2026). Godot 4.8 is in beta.
+The latest stable release is Godot 4.8 (10 December 2026).
 
 ### Is Godot 4.8 out?
-Not as stable. The latest build is beta 4 (18 November 2026). The beta 4 post says it may be the last beta snapshot of the 4.8 cycle, but it does not give a release candidate or stable date. The release policy estimates a stable release in the last quarter of 2026, with no date announced.
+Yes. Godot 4.8 stable was released on 10 December 2026. See [what is new and what breaks](/godot-4-8/).
 
-### Is Godot 4.4 still supported?
-No. According to the release policy, Godot 4.4 and earlier are end of life.
+### When is Godot 4.9 coming out?
+There is no exact date. The release policy estimates Q2 or Q3 2027. The first dev snapshot came out on 23 December 2026.
+
+### Is Godot 4.5 still supported?
+No. According to the release policy, Godot 4.5 and earlier 4.x versions are no longer supported.
 
 ### Which Godot versions are supported right now?
-Godot 4.7 and 4.6 have full support, Godot 4.5 has partial support, and Godot 3.6 is supported as the long-term Godot 3 branch.
+Godot 4.8 and 4.7 have full support, Godot 4.6 has partial support, and Godot 3.6 is supported as the long-term Godot 3 branch.
 
 ### Should I still use Godot 3?
 Godot 3.6 is still supported. For new projects use Godot 4.
 
 ## Update log
 
+- **28 December 2026:** Godot 4.8 stable and 4.9 dev 1 added. Support status updated: 4.6 is now partial, 4.5 is end of life.
 - **19 November 2026:** Godot 4.8 beta 4 (18 November) added to the table and FAQ.
 - **13 November 2026:** Godot 4.8 beta 3 (9 November) added to the table and FAQ.
 - **28 October 2026:** first version, checked against the official download archive, release policy and release pages.
@@ -144,11 +154,10 @@ Godot 3.6 is still supported. For new projects use Godot 4.
 ## Sources
 
 - [Godot download archive](https://godotengine.org/download/archive/)
-- [Release policy (official docs)](https://docs.godotengine.org/en/stable/about/release_policy.html)
+- [Release policy (official docs)](https://docs.godotengine.org/en/latest/about/release_policy.html)
+- [Godot 4.8 release page](https://godotengine.org/releases/4.8/)
 - [Godot 4.7 release page](https://godotengine.org/releases/4.7/)
 - [Godot 4.6 release page](https://godotengine.org/releases/4.6/)
 - [Godot 4.5 release page](https://godotengine.org/releases/4.5/)
 - [Godot 4.4 release page](https://godotengine.org/releases/4.4/)
-- [Dev snapshot: Godot 4.8 beta 1](https://godotengine.org/article/dev-snapshot-godot-4-8-beta-1/)
-- [Dev snapshot: Godot 4.8 beta 3](https://godotengine.org/article/dev-snapshot-godot-4-8-beta-3/)
-- [Dev snapshot: Godot 4.8 beta 4](https://godotengine.org/article/dev-snapshot-godot-4-8-beta-4/)
+- [Dev snapshot: Godot 4.9 dev 1](https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/)

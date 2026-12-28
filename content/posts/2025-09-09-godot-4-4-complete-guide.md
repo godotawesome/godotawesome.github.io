@@ -13,7 +13,7 @@ updated: 2026-10-23
 
 **Godot 4.4** added experimental **Jolt Physics**, **typed dictionaries**, a **.NET 8** minimum for C#, an **embedded game window** in the editor and a new **Metal** backend for Apple platforms. This page summarizes the official release notes and what to check when upgrading.
 
-Godot 4.4 is now an older release. The current stable line is 4.7 (4.7.2 was released on 18 August 2026), and 4.8 is in beta. If you are starting a new project, use a newer version.
+Godot 4.4 is now an older release. The latest stable version is [Godot 4.8](/godot-4-8/) (10 December 2026). If you are starting a new project, use a newer version.
 
 ## 30-second summary
 

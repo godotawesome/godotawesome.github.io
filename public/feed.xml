@@ -5,7 +5,7 @@
     <description>Your place for Godot Engine content: tutorials, projects, and community insights for indie developers and open-source creators.</description>
     <link>https://godotawesome.com/</link>
     <atom:link href="https://godotawesome.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 07:04:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:10:59 GMT</lastBuildDate>
       <item>
         <title>Fix Wrong-Way glTF Animations in Godot 4.8</title>
         <description>A measured glTF rotation import problem, the Godot optimizer workaround, and how to compare real animation keys before and after reimporting.</description>

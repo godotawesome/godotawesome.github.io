@@ -89,7 +89,7 @@ The release notes mark nothing in 4.7 as experimental.
 
 The official upgrade guide says it should be relatively safe for most projects made with 4.6. Some behavior changed, especially around Jolt physics, input device IDs, UI and defaults for new projects. Read [our Godot 4.6 to 4.7 migration guide](/godot-4-6-to-4-7-migration/) before you move a real project, and test on a copy first.
 
-Godot 4.7 and 4.6 both have full support. Godot 4.8 is in beta, see [what is new in 4.8](/godot-4-8/).
+Godot 4.7 still has full support, but the latest stable version is now Godot 4.8. See [what is new in 4.8](/godot-4-8/).
 
 ## FAQ
 
@@ -106,7 +106,7 @@ The Asset Store replaces the Asset Library in 4.7.
 Yes. The `VirtualJoystick` node has Fixed, Dynamic and Following modes.
 
 ### Is Godot 4.7 still supported?
-Yes, it has full support as the latest stable branch. See [Godot versions](/godot-versions/) for the current status.
+Yes, it has full support, although Godot 4.8 is now the latest stable version. See [Godot versions](/godot-versions/) for the current status.
 
 ## Update log
 
