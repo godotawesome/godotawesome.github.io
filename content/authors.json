@@ -62,5 +62,15 @@
     "type": "Organization",
     "avatar": "/assets/images/united-digiart-vision.png",
     "description": "We build offline tools for game audio and test how layered WAV files play in Godot."
+  },
+  "soup-has-knees": {
+    "name": "Soup Has Knees",
+    "display_name": "Soup Has Knees",
+    "type": "Organization",
+    "avatar": "/assets/images/soup-has-knees.png",
+    "email": "",
+    "web": "https://soup-has-knees-godot-motion-lab.fakhruddinsyazwan.chatgpt.site",
+    "twitter": "",
+    "description": "Independent game asset studio focusing on functional animation and reproducible Godot import checks."
   }
 }
