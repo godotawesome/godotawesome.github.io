@@ -8,7 +8,7 @@ image: assets/images/articles/best-godot-plugins-2026.png
 description: "The best Godot plugins and addons in 2026: Dialogic, Phantom Camera, Terrain3D, GodotSteam and more. Quick picks table with install links for Godot 4."
 featured: false
 hidden: false
-updated: 2026-11-13
+updated: 2026-12-28
 ---
 
 Looking for the **best Godot plugins in 2026**? This list is built for people who want answers fast: what to install, why it matters, and where to get it. It replaces our older "Best Godot Plugins 2025" list, which now redirects here.
@@ -19,12 +19,12 @@ I skipped the filler. These are the addons that keep showing up in real Godot 4 
 
 | Need | Plugin | Best for |
 |---|---|---|
-| Dialogue / VN / RPG talk | Dialogic or Dialogue Manager | Story games |
+| Visual dialogue editor | Dialogic | Visual novels, story games |
+| Script-style dialogue | Dialogue Manager | RPG and branching text |
 | Camera feel | Phantom Camera | 2D and 3D |
 | Outdoor maps | Terrain3D | Open world, survival |
 | Steam release | GodotSteam | PC / Steam features |
 | Pixel animations | Aseprite Wizard | 2D pixel art |
-| Better physics | Godot Jolt | 3D action, racing |
 | Scatter foliage / props | ProtonScatter | Large 3D levels |
 | AI behaviors | LimboAI | Enemies, NPCs |
 | Editor Git | Godot Git Plugin | Solo or team workflow |
@@ -33,12 +33,12 @@ I skipped the filler. These are the addons that keep showing up in real Godot 4 
 ## How to install any Godot plugin
 
 1. Open your project in **Godot 4**
-2. Go to the **AssetLib** tab
+2. Open the asset tab at the top of the editor (the **Asset Store** since Godot 4.7, **AssetLib** in older versions)
 3. Search the plugin name
 4. Download, then install (keep the `addons/` folder structure)
 5. Enable it under **Project → Project Settings → Plugins**
 
-Prefer GitHub? Drop the addon folder into `res://addons/`, then enable it the same way. Always check the README for the Godot version (4.2, 4.3, 4.4+, etc.).
+Prefer GitHub? Drop the addon folder into `res://addons/`, then enable it the same way. Always check the README for the Godot version (for example 4.7 or 4.8).
 
 ## Best Godot plugins 2026
 
@@ -51,7 +51,7 @@ Prefer GitHub? Drop the addon folder into `res://addons/`, then enable it the sa
 
 **Get it:** <a href="https://godotengine.org/asset-library/asset/917" target="_blank">Asset Library</a> · <a href="https://github.com/dialogic-godot/dialogic" target="_blank">GitHub</a>
 
-**Alternative:** [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) if you prefer a script-like dialogue format over a fully visual editor.
+**Alternative:** Dialogue Manager (number 6 below) if you prefer a script-like dialogue format over a fully visual editor.
 
 ---
 
@@ -62,7 +62,7 @@ Prefer GitHub? Drop the addon folder into `res://addons/`, then enable it the sa
 
 **Quick win:** Add a `PhantomCamera2D` / `PhantomCamera3D`, point it at your player, set follow + tween settings, and stop fighting custom camera scripts every time a boss fight starts.
 
-**Get it:** <a href="https://godotengine.org/asset-library/" target="_blank">Asset Library (search "Phantom Camera")</a> · <a href="https://github.com/ramokz/phantom-camera" target="_blank">GitHub</a>
+**Get it:** <a href="https://store.godotengine.org/asset/ramokz/phantom-camera/" target="_blank">Asset Store</a> · <a href="https://github.com/ramokz/phantom-camera" target="_blank">GitHub</a>
 
 ---
 
@@ -84,7 +84,7 @@ Prefer GitHub? Drop the addon folder into `res://addons/`, then enable it the sa
 
 **Tip:** Read the setup docs carefully. Steam plugins involve Steamworks SDK setup, so budget an afternoon the first time.
 
-**Get it:** <a href="https://github.com/GodotSteam/GodotSteam" target="_blank">GodotSteam GitHub</a>
+**Get it:** <a href="https://store.godotengine.org/asset/godotsteam/godotsteam-gdextension/" target="_blank">Asset Store (GDExtension)</a> · <a href="https://codeberg.org/godotsteam/godotsteam" target="_blank">Codeberg</a>. The old GitHub repository is archived.
 
 ---
 
@@ -99,15 +99,14 @@ Related deep dive on this site: <a href="/godot-aseprite-wizard-plugin/">Godot A
 
 ---
 
-### 6. Godot Jolt
-**What it is:** A Jolt Physics integration that can replace Godot's default 3D physics backend.
+### 6. Dialogue Manager
+**What it is:** A nonlinear dialogue system where you write conversations as text, close to a script.
 
-**Use it when:** Default physics feels unstable for your use case (fast objects, stacking, vehicles, lots of rigid bodies).
+**Use it when:** You want branching dialogue but prefer typing to connecting blocks in a visual editor.
 
-**Reality check:** Not every project needs it. Try default physics first. Switch to Jolt if you hit consistency or tunneling issues.
+**Dialogic or Dialogue Manager?** Pick Dialogic for portraits and a visual timeline. Pick Dialogue Manager if you write dialogue as plain text and want your own dialogue box design.
 
-**Guide:** <a href="/godot-jolt-physics-how-to-enable/">Godot Jolt Physics: how to enable</a>  
-**Get it:** built into Godot 4.6 (Project Settings). Older extension: <a href="https://github.com/godot-jolt/godot-jolt" target="_blank">godot-jolt on GitHub</a>
+**Get it:** <a href="https://github.com/nathanhoad/godot_dialogue_manager" target="_blank">Dialogue Manager GitHub</a>
 
 ---
 
@@ -118,7 +117,7 @@ Related deep dive on this site: <a href="/godot-aseprite-wizard-plugin/">Godot A
 
 **Pairs well with:** Terrain3D for outdoor maps.
 
-**Get it:** Search Asset Library / GitHub for **ProtonScatter** (confirm Godot 4 compatibility on the release page before installing).
+**Get it:** <a href="https://store.godotengine.org/asset/hungryproton/protonscatter/" target="_blank">Asset Store</a> · <a href="https://github.com/HungryProton/scatter" target="_blank">GitHub mirror</a>
 
 ---
 
@@ -129,7 +128,7 @@ Related deep dive on this site: <a href="/godot-aseprite-wizard-plugin/">Godot A
 
 **Good fit for:** Patrol → chase → attack loops, NPC routines, and reusable AI graphs.
 
-**Get it:** <a href="https://github.com/limbonaut/limboai" target="_blank">LimboAI GitHub</a>
+**Get it:** <a href="https://store.godotengine.org/asset/limbonaut/limboai/" target="_blank">Asset Store</a> · <a href="https://github.com/limbonaut/limboai" target="_blank">GitHub</a>
 
 ---
 
@@ -140,7 +139,7 @@ Related deep dive on this site: <a href="/godot-aseprite-wizard-plugin/">Godot A
 
 **Still recommended:** Learn basic Git on the command line. The plugin helps day-to-day; it does not replace understanding commits and branches.
 
-**Get it:** <a href="https://godotengine.org/asset-library/" target="_blank">Asset Library (search "Git")</a>
+**Get it:** <a href="https://github.com/godotengine/godot-git-plugin" target="_blank">Godot Git Plugin GitHub</a>
 
 ---
 
@@ -151,7 +150,7 @@ Related deep dive on this site: <a href="/godot-aseprite-wizard-plugin/">Godot A
 
 **Watch out:** Mobile ad plugins move fast. Always match the plugin version to your Godot version and export templates.
 
-**Get it:** Search Asset Library for **AdMob** and check recent update dates + Godot 4 support notes.
+**Get it:** <a href="https://github.com/poingstudios/godot-admob-plugin" target="_blank">Poing Godot AdMob GitHub</a>
 
 ---
 
@@ -185,7 +184,8 @@ Also useful if you model low-poly / voxel assets: our <a href="/blockbench-compl
 1. Terrain3D
 2. ProtonScatter
 3. Phantom Camera
-4. Godot Jolt (if physics needs it)
+
+For physics you do not need a plugin: Jolt is built into Godot and is the default for new 3D projects since 4.6. See <a href="/godot-jolt-physics-how-to-enable/">how to enable Jolt</a>.
 
 ### Story / RPG
 1. Dialogic
@@ -207,6 +207,7 @@ Also useful if you model low-poly / voxel assets: our <a href="/blockbench-compl
 
 A few names from older "top plugins" posts are less useful as default recommendations in 2026:
 
+- **Godot Jolt extension:** Jolt physics is now part of Godot itself, so there is nothing to install. The old extension only supports Godot 4.3 to 4.6. For older projects, see <a href="/godot-jolt-physics-how-to-enable/">how to enable Jolt</a>
 - **Random Facebook SDK wrappers:** social login demand dropped; check if you truly need it
 - **CSG "plugins":** Godot already ships CSG nodes
 - **Unmaintained Godot 3-only ports:** always verify last commit date and Godot 4 support
@@ -221,6 +222,22 @@ If an addon has not been updated for your Godot minor version, treat that as a r
 4. **Export early.** Editor-only plugins are fine. Runtime plugins need platform testing.
 5. **Remove what you do not use.** Dead addons still add noise and update risk.
 
+## Guides from guest authors
+
+Not plugins, but useful next to them. These are guest articles written by other Godot developers and tool makers.
+
+| Problem | Guest article | Author |
+|---|---|---|
+| Release an iOS build without a Mac | [Ship a Godot iOS game from an Android phone](/ship-godot-ios-game-from-android-phone/) | allofthecheeses (works on ShipThis) |
+| Add an iOS 26 app icon | [Liquid Glass icons for Godot iOS games](/godot-ios-liquid-glass-icons/) | allofthecheeses (works on ShipThis) |
+| Check AI-made 3D props before import | [Pre-import checklist for AI-generated props](/inspect-ai-generated-3d-props-godot-4/) | Tover Wu (represents Quady3D AI) |
+| glTF animation turns the wrong way | [Fix wrong-way glTF animations](/godot-gltf-rotation-import-optimizer/) | Soup Has Knees (makes game assets) |
+| Layered music loops drift apart | [Why two WAV loops drift apart](/wav-loop-drift/) | United DigiArt Vision (makes WAV Stem Loop Editor) |
+| Hitbox covers the wrong tiles | [Which tiles does a Rect2i hitbox cover?](/rect2i-hitbox-tile-span/) | ARTCORE Editorial Team |
+| An AI tool stops in the middle of a scene edit | [Inspect before retrying a scene edit](/interrupted-scene-edit-tools/) | Tejesh Vaish |
+
+Guest articles are unpaid, and writing one does not add a tool to the plugin list above. Want to share your own fix? See <a href="/write-for-godotawesome/">how to write for GodotAwesome</a>.
+
 ## FAQ
 
 ### What are the best Godot addons for beginners?
@@ -230,7 +247,7 @@ Start with **Phantom Camera**, **Aseprite Wizard** (if you use Aseprite), and **
 Most popular ones are free and open source. Always check the license (MIT, etc.) before commercial release.
 
 ### Where should I download Godot plugins?
-Prefer the official <a href="https://godotengine.org/asset-library/" target="_blank">Godot Asset Library</a> or the plugin's GitHub releases page. Be careful with random mirror sites.
+Prefer the official <a href="https://store.godotengine.org/" target="_blank">Godot Asset Store</a> (it replaced the Asset Library in Godot 4.7) or the plugin's GitHub releases page. Be careful with random mirror sites.
 
 ### Godot 3 vs Godot 4 plugins
 They are not interchangeable. A Godot 3 addon will not magically work in Godot 4. Look for a Godot 4 branch or a rewritten release.
@@ -245,11 +262,11 @@ If you want a short shopping list for **best Godot plugins 2026**:
 - **Steam:** GodotSteam
 - **2D art pipeline:** Aseprite Wizard
 - **AI:** LimboAI
-- **Physics headaches:** Godot Jolt
+- **Text-first dialogue:** Dialogue Manager
 
 Install two or three that match your current project. Learn them. Then expand.
 
 **Resources:**
-- <a href="https://godotengine.org/asset-library/" target="_blank">Godot Asset Library</a>
+- <a href="https://store.godotengine.org/" target="_blank">Godot Asset Store</a>
 - <a href="https://docs.godotengine.org/en/stable/tutorials/plugins/index.html" target="_blank">Official plugin docs</a>
 - <a href="/godot-versions/">Godot versions and support status</a>
