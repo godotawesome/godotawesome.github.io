@@ -5,7 +5,7 @@ description: "Cookie and analytics choices on GodotAwesome: Umami, Google Analyt
 
 # Cookie Policy
 
-Last updated: August 6, 2026
+Last updated: December 30, 2026
 
 ## What are Cookies?
 
@@ -15,7 +15,7 @@ Cookies are small text files stored on your device by your browser. Some tools w
 
 | Category | Tools | Default |
 |----------|-------|---------|
-| Necessary | Consent preference storage | Always on |
+| Necessary | Consent preference storage, closed promotion storage | Always on |
 | Privacy-friendly analytics | Umami Cloud (cookieless pageviews) | Always on |
 | Analytics cookies | Google Analytics, Microsoft Clarity | Off until you accept |
 
@@ -25,9 +25,11 @@ We do **not** currently use advertising cookies or third-party ad networks on th
 
 We store your cookie preferences (localStorage + a preference cookie) so we remember your Analytics choice.
 
+If you close or click a promotion for one of our own projects, we remember that in your browser (localStorage) so it does not appear again. We also remember that it was already shown during your visit (sessionStorage). This information stays in your browser.
+
 ## Umami (no consent cookie required)
 
-Umami is used for aggregate pageview statistics. In our configuration it is privacy-friendly and does not use consent-gated tracking cookies. If that configuration changes, we will move it behind the Analytics opt-in and update this policy.
+Umami is used for aggregate statistics: page views and clicks on our own promotions. In our configuration it is privacy-friendly and does not use consent-gated tracking cookies. If that configuration changes, we will move it behind the Analytics opt-in and update this policy.
 
 ## Analytics (optional)
 

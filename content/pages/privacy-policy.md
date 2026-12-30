@@ -5,7 +5,7 @@ description: How GodotAwesome collects and uses data, including Umami, Google An
 
 # Privacy Policy
 
-Last updated: November 14, 2026
+Last updated: December 30, 2026
 
 ## General Information
 
@@ -15,7 +15,7 @@ Last updated: November 14, 2026
 
 ### Umami (always on)
 
-We use [Umami Cloud](https://umami.is/) for privacy-friendly, cookieless pageview analytics. Umami is configured without personal identification cookies. It helps us understand aggregate traffic (page views) without requiring cookie consent.
+We use [Umami Cloud](https://umami.is/) for privacy-friendly, cookieless pageview analytics. Umami is configured without personal identification cookies. It helps us understand aggregate traffic (page views and clicks on our own promotions) without requiring cookie consent.
 
 ### Google Analytics and Microsoft Clarity (optional)
 
@@ -26,7 +26,7 @@ These load **only if you opt in** via our cookie banner (Analytics category):
 
 ## Advertising
 
-We do **not** currently show third-party advertisements on this website.
+We do **not** show third-party advertisements on this website. We do show promotions for our own projects. We use Umami to count how often they are seen, clicked, minimized or closed. These counts are not used to build a profile of you.
 
 ## Information We Collect
 

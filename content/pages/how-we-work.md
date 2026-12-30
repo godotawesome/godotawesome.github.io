@@ -42,7 +42,9 @@ We fix confirmed mistakes as soon as we can and update the article date.
 
 ## Independence
 
-GodotAwesome currently shows no ads and no affiliate links. If that changes, sponsored and affiliate content will be clearly labeled, and editorial decisions will stay independent of it.
+GodotAwesome shows no third-party ads and no affiliate links. We do promote our own projects, such as games, plugins and tools, and we always say that they are ours. If one of our own projects appears in a list or article, we say so there.
+
+If we ever add sponsored or affiliate content, it will be clearly labeled, and editorial decisions will stay independent of it.
 
 ## Guest authors
 
