@@ -61,5 +61,5 @@ export function steamLink(placement: Placement): string {
   return `https://store.steampowered.com/app/5903550/?utm_source=godotawesome&utm_medium=banner&utm_campaign=${PHASE}&utm_content=${placement}`;
 }
 
-/** localStorage: the popup was closed or clicked. sessionStorage: it was already shown in this visit. */
+/** localStorage: clicked, and the days it was shown or closed. sessionStorage: the page where it was closed. */
 export const POPUP_STORAGE_KEY = `godotawesome_own_game_popup_${PHASE}`;

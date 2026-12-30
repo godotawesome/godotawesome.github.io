@@ -19,26 +19,57 @@ const BANNER_PATH = "/games-made-with-godot";
 /** /games/ only redirects to the page above. */
 const EXCLUDED_PATHS = ["/games"];
 
-type View = "waiting" | "card" | "pill" | "done";
+/** On desktop a closed text box may return on the next page. On phones and tablets it waits for the next day. */
+const DESKTOP_QUERY = "(min-width: 1024px)";
 
-function wasShown(): boolean {
+type View = "waiting" | "card" | "pill" | "closed" | "done";
+
+/** Kept in localStorage. Days are local dates, so "today" ends at the visitor's midnight. */
+type Memory = { clicked?: boolean; cardDay?: string; closedDay?: string };
+
+const today = () => new Date().toDateString();
+
+/** null means storage is blocked. Then we cannot remember a "close", so the popup stays away. */
+function readMemory(): Memory | null {
   try {
-    return !!(localStorage.getItem(POPUP_STORAGE_KEY) || sessionStorage.getItem(POPUP_STORAGE_KEY));
+    const value: unknown = JSON.parse(localStorage.getItem(POPUP_STORAGE_KEY) ?? "{}");
+    return value && typeof value === "object" ? (value as Memory) : {};
   } catch {
-    // Without storage we cannot remember a "close", so do not show the popup at all.
-    return true;
+    return null;
   }
 }
 
-function remember(area: "local" | "session") {
+function remember(change: Memory) {
   try {
-    (area === "local" ? localStorage : sessionStorage).setItem(POPUP_STORAGE_KEY, "1");
+    localStorage.setItem(POPUP_STORAGE_KEY, JSON.stringify({ ...readMemory(), ...change }));
   } catch {
     // Storage is blocked or full.
   }
 }
 
-/** Small box for the maintainer's own game. Opens once per visit and never over the cookie box. */
+/** The page where the box was closed, so a reload of that page does not bring it back. */
+function closedHere(path: string): boolean {
+  try {
+    const closedPath = sessionStorage.getItem(POPUP_STORAGE_KEY);
+    if (closedPath === path) return true;
+    if (closedPath !== null) sessionStorage.removeItem(POPUP_STORAGE_KEY);
+  } catch {
+    // Handled by readMemory().
+  }
+  return false;
+}
+
+function mayOpen(path: string): boolean {
+  const memory = readMemory();
+  if (closedHere(path) || !memory || memory.clicked) return false;
+  return window.matchMedia(DESKTOP_QUERY).matches || memory.closedDay !== today();
+}
+
+/**
+ * Small box for the maintainer's own game, never over the cookie box.
+ * Image card: at most once a day. Text box: after a close it returns on the next page on desktop,
+ * and the next day on phones. After a click on the Steam link it does not return in this phase.
+ */
 export function OwnGamePopup() {
   const pathname = usePathname();
   const path = (pathname ?? "").replace(/\/+$/, "");
@@ -62,13 +93,19 @@ export function OwnGamePopup() {
     };
   }, []);
 
+  // A closed box gets another chance on the next page; mayOpen() decides if it may use it.
+  useEffect(() => {
+    setView((v) => (v === "closed" ? "waiting" : v));
+  }, [path]);
+
   // Open after a delay or after scrolling, whichever comes first. With a banner on the page: once it is out of view.
   useEffect(() => {
-    if (view !== "waiting" || !allowed || consent === "unknown" || cookiePanelOpen || wasShown()) return;
+    if (view !== "waiting" || !allowed || consent === "unknown" || cookiePanelOpen || !mayOpen(path)) return;
 
     const open = () => {
-      const next = !textOnly && window.matchMedia(CARD_QUERY).matches ? "card" : "pill";
-      remember("session");
+      const cardAllowed = !textOnly && readMemory()?.cardDay !== today();
+      const next = cardAllowed && window.matchMedia(CARD_QUERY).matches ? "card" : "pill";
+      if (next === "card") remember({ cardDay: today() });
       setView(next);
       trackEvent("fac_view", { placement: PLACEMENT, format: next });
     };
@@ -101,7 +138,7 @@ export function OwnGamePopup() {
       window.clearTimeout(timer);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [view, allowed, textOnly, consent, cookiePanelOpen, pathname]);
+  }, [view, allowed, textOnly, consent, cookiePanelOpen, path]);
 
   // Shrink the card if the window becomes too small for it, or on the page that has the banner.
   useEffect(() => {
@@ -119,14 +156,20 @@ export function OwnGamePopup() {
   }, [view, textOnly]);
 
   const finish = useCallback(() => {
-    remember("local");
+    remember({ clicked: true });
     setView("done");
   }, []);
 
   const close = useCallback(() => {
     trackEvent("fac_close", { placement: PLACEMENT, format: view });
-    finish();
-  }, [view, finish]);
+    remember({ closedDay: today() });
+    try {
+      sessionStorage.setItem(POPUP_STORAGE_KEY, path);
+    } catch {
+      // Storage is blocked or full.
+    }
+    setView("closed");
+  }, [view, path]);
 
   const minimize = () => {
     trackEvent("fac_minimize", { placement: PLACEMENT });

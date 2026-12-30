@@ -25,7 +25,7 @@ We do **not** currently use advertising cookies or third-party ad networks on th
 
 We store your cookie preferences (localStorage + a preference cookie) so we remember your Analytics choice.
 
-If you close or click a promotion for one of our own projects, we remember that in your browser (localStorage) so it does not appear again. We also remember that it was already shown during your visit (sessionStorage). This information stays in your browser.
+If you close or click a promotion for one of our own projects, we remember that in your browser (localStorage and sessionStorage) so we do not keep showing it to you. We also remember the last day it was shown. This information stays in your browser.
 
 ## Umami (no consent cookie required)
 
