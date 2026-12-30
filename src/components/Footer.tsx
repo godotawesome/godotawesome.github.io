@@ -46,6 +46,9 @@ export function Footer() {
             <Link href="/games-made-with-godot/" className="text-black/70">
               Games with Godot
             </Link>
+            <Link href="/best-godot-plugins-2026/" className="text-black/70">
+              Plugins for Godot
+            </Link>
             <Link href="/about/" className="text-black/70">
               About
             </Link>

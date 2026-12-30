@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { BANNER_IMAGE, BANNER_LABEL, GAME_NAME, SHOW_TABLE_BANNER, TEXT } from "@/lib/own-game";
+import { BANNER_ID, BANNER_IMAGE, BANNER_LABEL, GAME_NAME, SHOW_TABLE_BANNER, TEXT } from "@/lib/own-game";
 import { trackEvent } from "@/lib/umami";
 import { OwnGameLink } from "./OwnGameLink";
 
@@ -29,6 +29,7 @@ export function OwnGameBanner() {
   return (
     <aside
       ref={ref}
+      id={BANNER_ID}
       aria-label={`${GAME_NAME}, a game by the author of this site`}
       className="mb-5 flex flex-col gap-3 rounded-xl border border-black/[0.08] bg-white p-3.5 shadow-sm md:flex-row md:items-center md:gap-5"
     >

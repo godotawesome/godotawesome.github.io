@@ -7,6 +7,9 @@ import { SITE } from "@/lib/site";
 
 type NavItem = { name: string; slug: string; count: number };
 
+const GAMES_LINK = { href: "/games-made-with-godot/", label: "Games with Godot" };
+const PLUGINS_LINK = { href: "/best-godot-plugins-2026/", label: "Plugins for Godot" };
+
 type HeaderProps = {
   categories: NavItem[];
   tags: NavItem[];
@@ -15,6 +18,7 @@ type HeaderProps = {
 export function Header({ categories, tags }: HeaderProps) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [gamesOpen, setGamesOpen] = useState(false);
   const [catOpen, setCatOpen] = useState(false);
   const [tagOpen, setTagOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -67,9 +71,42 @@ export function Header({ categories, tags }: HeaderProps) {
               open ? "flex" : "hidden"
             } absolute left-0 right-0 top-full flex-col gap-1 border-b border-black/5 bg-white p-4 shadow-md md:static md:flex md:flex-row md:items-center md:gap-1 md:border-0 md:bg-transparent md:p-0 md:shadow-none`}
           >
-            <Link href="/games-made-with-godot/" className="nav-link" onClick={() => setOpen(false)}>
-              Games with Godot
-            </Link>
+            <div
+              className="relative flex flex-col gap-1 md:block"
+              onMouseEnter={() => setGamesOpen(true)}
+              onMouseLeave={() => setGamesOpen(false)}
+              onFocus={() => setGamesOpen(true)}
+              onBlur={(e) => {
+                if (!e.currentTarget.contains(e.relatedTarget)) setGamesOpen(false);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === "Escape") setGamesOpen(false);
+              }}
+            >
+              <Link href={GAMES_LINK.href} className="nav-link" onClick={() => setOpen(false)}>
+                {GAMES_LINK.label}
+              </Link>
+              {/* Phone menu: no hover there, so the second link is always visible. */}
+              <Link href={PLUGINS_LINK.href} className="nav-link md:hidden" onClick={() => setOpen(false)}>
+                {PLUGINS_LINK.label}
+              </Link>
+              <div
+                className={`absolute left-0 top-full z-20 hidden min-w-[200px] rounded-md border border-black/10 bg-white py-2 shadow-lg ${
+                  gamesOpen ? "md:block" : ""
+                }`}
+              >
+                {[GAMES_LINK, PLUGINS_LINK].map((l) => (
+                  <Link
+                    key={l.href}
+                    href={l.href}
+                    className="block px-3 py-1.5 text-sm text-black/70 hover:bg-black/[0.03] hover:text-primary"
+                    onClick={() => setGamesOpen(false)}
+                  >
+                    {l.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
 
             <div
               className="relative"

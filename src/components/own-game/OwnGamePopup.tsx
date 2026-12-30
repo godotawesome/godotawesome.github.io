@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { COOKIE_PANEL_EVENT, readConsent } from "@/components/CookieConsent";
-import { GAME_NAME, ICON, POPUP_STORAGE_KEY, SHOW_BOTTOM_POPUP, TEXT } from "@/lib/own-game";
+import { BANNER_ID, GAME_NAME, ICON, POPUP_STORAGE_KEY, SHOW_BOTTOM_POPUP, TEXT } from "@/lib/own-game";
 import { trackEvent } from "@/lib/umami";
 import { OwnGameLink } from "./OwnGameLink";
 
@@ -14,8 +14,10 @@ const SCROLL_SHARE = 0.4;
 const AFTER_CONSENT_MS = 5000;
 /** The image card needs room. Phones and small windows get the text version. */
 const CARD_QUERY = "(min-width: 1024px) and (min-height: 600px)";
-/** The table page has its own banner; /games/ only redirects there. */
-const EXCLUDED_PATHS = ["/games-made-with-godot", "/games"];
+/** This page has the banner, so it only gets the text version, after the banner is scrolled past. */
+const BANNER_PATH = "/games-made-with-godot";
+/** /games/ only redirects to the page above. */
+const EXCLUDED_PATHS = ["/games"];
 
 type View = "waiting" | "card" | "pill" | "done";
 
@@ -39,7 +41,9 @@ function remember(area: "local" | "session") {
 /** Small box for the maintainer's own game. Opens once per visit and never over the cookie box. */
 export function OwnGamePopup() {
   const pathname = usePathname();
-  const allowed = SHOW_BOTTOM_POPUP && !EXCLUDED_PATHS.includes((pathname ?? "").replace(/\/+$/, ""));
+  const path = (pathname ?? "").replace(/\/+$/, "");
+  const allowed = SHOW_BOTTOM_POPUP && !EXCLUDED_PATHS.includes(path);
+  const textOnly = path === BANNER_PATH;
   const [view, setView] = useState<View>("waiting");
   const [consent, setConsent] = useState<"unknown" | "earlier" | "just_now">("unknown");
   const [cookiePanelOpen, setCookiePanelOpen] = useState(false);
@@ -58,16 +62,33 @@ export function OwnGamePopup() {
     };
   }, []);
 
-  // Open after a delay or after scrolling, whichever comes first.
+  // Open after a delay or after scrolling, whichever comes first. With a banner on the page: once it is out of view.
   useEffect(() => {
     if (view !== "waiting" || !allowed || consent === "unknown" || cookiePanelOpen || wasShown()) return;
 
     const open = () => {
-      const next = window.matchMedia(CARD_QUERY).matches ? "card" : "pill";
+      const next = !textOnly && window.matchMedia(CARD_QUERY).matches ? "card" : "pill";
       remember("session");
       setView(next);
       trackEvent("fac_view", { placement: PLACEMENT, format: next });
     };
+    const banner = textOnly ? document.getElementById(BANNER_ID) : null;
+    if (banner) {
+      let armed = consent === "earlier";
+      const check = () => {
+        if (armed && banner.getBoundingClientRect().bottom < 0) open();
+      };
+      const wait = window.setTimeout(() => {
+        armed = true;
+        check();
+      }, armed ? 0 : AFTER_CONSENT_MS);
+      window.addEventListener("scroll", check, { passive: true });
+      return () => {
+        window.clearTimeout(wait);
+        window.removeEventListener("scroll", check);
+      };
+    }
+
     const onScroll = () => {
       const room = document.documentElement.scrollHeight - window.innerHeight;
       if (room > 0 && window.scrollY / room >= SCROLL_SHARE) open();
@@ -80,18 +101,22 @@ export function OwnGamePopup() {
       window.clearTimeout(timer);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [view, allowed, consent, cookiePanelOpen, pathname]);
+  }, [view, allowed, textOnly, consent, cookiePanelOpen, pathname]);
 
-  // Shrink the card if the window becomes too small for it.
+  // Shrink the card if the window becomes too small for it, or on the page that has the banner.
   useEffect(() => {
     if (view !== "card") return;
+    if (textOnly) {
+      setView("pill");
+      return;
+    }
     const query = window.matchMedia(CARD_QUERY);
     const onChange = () => {
       if (!query.matches) setView("pill");
     };
     query.addEventListener("change", onChange);
     return () => query.removeEventListener("change", onChange);
-  }, [view]);
+  }, [view, textOnly]);
 
   const finish = useCallback(() => {
     remember("local");

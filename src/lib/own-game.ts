@@ -51,6 +51,8 @@ const COPY = {
 } as const;
 
 export const TEXT = COPY[PHASE];
+/** The popup looks for this id, so it waits until the banner has scrolled out of view. */
+export const BANNER_ID = "own-game-banner";
 export const BANNER_IMAGE = HEADER;
 export const BANNER_LABEL = "Made by the author of this site";
 
