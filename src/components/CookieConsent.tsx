@@ -11,6 +11,8 @@ export type ConsentState = {
 
 const STORAGE_KEY = "godotawesome_cookie_consent";
 export const OPEN_SETTINGS_EVENT = "open-cookie-settings";
+/** detail: true while the cookie box is on screen, so other fixed boxes can stay out of its way. */
+export const COOKIE_PANEL_EVENT = "cookie-panel-change";
 
 export function readConsent(): ConsentState | null {
   if (typeof window === "undefined") return null;
@@ -50,6 +52,11 @@ export function CookieConsent() {
     return () => window.removeEventListener(OPEN_SETTINGS_EVENT, openSettings);
   }, []);
 
+  const panelOpen = visible || settingsOpen;
+  useEffect(() => {
+    window.dispatchEvent(new CustomEvent(COOKIE_PANEL_EVENT, { detail: panelOpen }));
+  }, [panelOpen]);
+
   const acceptAll = () => {
     writeConsent({ analytics: true, advertising: false, timestamp: Date.now() });
     setVisible(false);
@@ -69,7 +76,7 @@ export function CookieConsent() {
   };
 
   // No floating button: it covered page content on small screens. Settings open from the footer link.
-  if (!visible && !settingsOpen) return null;
+  if (!panelOpen) return null;
 
   return (
     <div className="fixed inset-x-0 bottom-0 z-50 border-t border-black/10 bg-white p-4 shadow-[0_-8px_30px_rgba(0,0,0,0.08)]">

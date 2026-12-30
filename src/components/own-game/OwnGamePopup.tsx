@@ -1,0 +1,205 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { COOKIE_PANEL_EVENT, readConsent } from "@/components/CookieConsent";
+import { GAME_NAME, ICON, POPUP_STORAGE_KEY, SHOW_BOTTOM_POPUP, TEXT } from "@/lib/own-game";
+import { trackEvent } from "@/lib/umami";
+import { OwnGameLink } from "./OwnGameLink";
+
+const PLACEMENT = "bottom_popup";
+const DELAY_MS = 8000;
+const SCROLL_SHARE = 0.4;
+/** Quiet time after the visitor answers the cookie box. */
+const AFTER_CONSENT_MS = 5000;
+/** The image card needs room. Phones and small windows get the text version. */
+const CARD_QUERY = "(min-width: 1024px) and (min-height: 600px)";
+/** The table page has its own banner; /games/ only redirects there. */
+const EXCLUDED_PATHS = ["/games-made-with-godot", "/games"];
+
+type View = "waiting" | "card" | "pill" | "done";
+
+function wasShown(): boolean {
+  try {
+    return !!(localStorage.getItem(POPUP_STORAGE_KEY) || sessionStorage.getItem(POPUP_STORAGE_KEY));
+  } catch {
+    // Without storage we cannot remember a "close", so do not show the popup at all.
+    return true;
+  }
+}
+
+function remember(area: "local" | "session") {
+  try {
+    (area === "local" ? localStorage : sessionStorage).setItem(POPUP_STORAGE_KEY, "1");
+  } catch {
+    // Storage is blocked or full.
+  }
+}
+
+/** Small box for the maintainer's own game. Opens once per visit and never over the cookie box. */
+export function OwnGamePopup() {
+  const pathname = usePathname();
+  const allowed = SHOW_BOTTOM_POPUP && !EXCLUDED_PATHS.includes((pathname ?? "").replace(/\/+$/, ""));
+  const [view, setView] = useState<View>("waiting");
+  const [consent, setConsent] = useState<"unknown" | "earlier" | "just_now">("unknown");
+  const [cookiePanelOpen, setCookiePanelOpen] = useState(false);
+  const boxRef = useRef<HTMLElement>(null);
+  const moveFocus = useRef(false);
+
+  useEffect(() => {
+    if (readConsent()) setConsent("earlier");
+    const onConsent = () => setConsent((c) => (c === "unknown" ? "just_now" : c));
+    const onPanel = (e: Event) => setCookiePanelOpen((e as CustomEvent<boolean>).detail);
+    window.addEventListener("consent-updated", onConsent);
+    window.addEventListener(COOKIE_PANEL_EVENT, onPanel);
+    return () => {
+      window.removeEventListener("consent-updated", onConsent);
+      window.removeEventListener(COOKIE_PANEL_EVENT, onPanel);
+    };
+  }, []);
+
+  // Open after a delay or after scrolling, whichever comes first.
+  useEffect(() => {
+    if (view !== "waiting" || !allowed || consent === "unknown" || cookiePanelOpen || wasShown()) return;
+
+    const open = () => {
+      const next = window.matchMedia(CARD_QUERY).matches ? "card" : "pill";
+      remember("session");
+      setView(next);
+      trackEvent("fac_view", { placement: PLACEMENT, format: next });
+    };
+    const onScroll = () => {
+      const room = document.documentElement.scrollHeight - window.innerHeight;
+      if (room > 0 && window.scrollY / room >= SCROLL_SHARE) open();
+    };
+
+    const justAnswered = consent === "just_now";
+    const timer = window.setTimeout(open, justAnswered ? AFTER_CONSENT_MS : DELAY_MS);
+    if (!justAnswered) window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, [view, allowed, consent, cookiePanelOpen, pathname]);
+
+  // Shrink the card if the window becomes too small for it.
+  useEffect(() => {
+    if (view !== "card") return;
+    const query = window.matchMedia(CARD_QUERY);
+    const onChange = () => {
+      if (!query.matches) setView("pill");
+    };
+    query.addEventListener("change", onChange);
+    return () => query.removeEventListener("change", onChange);
+  }, [view]);
+
+  const finish = useCallback(() => {
+    remember("local");
+    setView("done");
+  }, []);
+
+  const close = useCallback(() => {
+    trackEvent("fac_close", { placement: PLACEMENT, format: view });
+    finish();
+  }, [view, finish]);
+
+  const minimize = () => {
+    trackEvent("fac_minimize", { placement: PLACEMENT });
+    // Keep keyboard users in place when the button they pressed goes away.
+    moveFocus.current = !!boxRef.current?.contains(document.activeElement);
+    setView("pill");
+  };
+
+  useEffect(() => {
+    if (view !== "pill" || !moveFocus.current) return;
+    moveFocus.current = false;
+    boxRef.current?.querySelector<HTMLElement>("button")?.focus();
+  }, [view]);
+
+  const shown = allowed && !cookiePanelOpen && (view === "card" || view === "pill");
+
+  useEffect(() => {
+    if (!shown) return;
+    const onKey = (e: KeyboardEvent) => {
+      // Escape belongs to the search window while that is open.
+      if (e.key === "Escape" && !document.querySelector('[aria-modal="true"]')) close();
+    };
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
+  }, [shown, close]);
+
+  if (!shown) return null;
+
+  const label = `${GAME_NAME}, a game by the author of this site`;
+
+  if (view === "card") {
+    return (
+      <aside
+        ref={boxRef}
+        aria-label={label}
+        className="own-game-in fixed inset-x-0 bottom-0 z-40 mx-auto w-[400px] rounded-t-xl border border-b-0 border-black/10 bg-white px-2 pt-2 shadow-[0_-6px_28px_rgba(0,0,0,0.18)] print:hidden"
+      >
+        <button
+          type="button"
+          onClick={minimize}
+          aria-label="Make this box smaller"
+          className="absolute -top-8 left-1/2 flex h-8 w-14 -translate-x-1/2 items-center justify-center rounded-t-lg border border-b-0 border-black/10 bg-white text-black/65 hover:text-primary"
+        >
+          <svg viewBox="0 0 20 20" aria-hidden className="h-5 w-5 fill-none stroke-current stroke-2">
+            <path d="m4 7 6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
+        <OwnGameLink placement={PLACEMENT} format="card" onFollow={finish} className="block text-black/70 no-underline">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={TEXT.popupImage.src}
+            width={TEXT.popupImage.width}
+            height={TEXT.popupImage.height}
+            alt={TEXT.popupImageAlt}
+            className="h-auto w-full rounded-lg bg-[#2b1f2f]"
+          />
+          <span className="flex items-center justify-center gap-3 px-1 py-2.5 text-[13px]">
+            {TEXT.popupText}
+            {TEXT.popupButton && (
+              <span className="whitespace-nowrap rounded-full bg-primary px-3 py-1.5 font-semibold text-white">
+                {TEXT.button}
+              </span>
+            )}
+          </span>
+        </OwnGameLink>
+      </aside>
+    );
+  }
+
+  return (
+    <aside
+      ref={boxRef}
+      aria-label={label}
+      className="own-game-in fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 flex max-w-[calc(100vw-2rem)] items-center rounded-2xl border border-black/10 bg-white pl-1 pr-4 shadow-[0_3px_14px_rgba(0,0,0,0.2)] print:hidden"
+    >
+      <button
+        type="button"
+        onClick={close}
+        aria-label="Close"
+        className="flex h-12 w-11 shrink-0 items-center justify-center text-black/65 hover:text-primary"
+      >
+        <svg viewBox="0 0 20 20" aria-hidden className="h-[18px] w-[18px] fill-none stroke-current stroke-2">
+          <path d="M5 5l10 10M15 5 5 15" strokeLinecap="round" />
+        </svg>
+      </button>
+      <OwnGameLink
+        placement={PLACEMENT}
+        format="pill"
+        onFollow={finish}
+        className="flex min-h-12 items-center gap-2.5 text-sm font-semibold no-underline"
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={ICON.src} width={26} height={26} alt="" className="shrink-0 rounded" />
+        <span className="flex flex-wrap items-baseline gap-x-2 leading-tight">
+          {TEXT.pillLink}
+          <span className="text-xs font-normal text-black/55">{TEXT.pillNote}</span>
+        </span>
+      </OwnGameLink>
+    </aside>
+  );
+}

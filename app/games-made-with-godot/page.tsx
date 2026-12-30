@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { GameFeedbackForm } from "@/components/games/GameFeedbackForm";
 import { GamesTable, StoreBadges } from "@/components/games/GamesTable";
+import { OwnGameBanner } from "@/components/own-game/OwnGameBanner";
 import { formatDate, withUtm } from "@/lib/games";
 import { getGamesData } from "@/lib/games-data";
 import { buildMetadata } from "@/lib/seo";
@@ -131,6 +132,7 @@ export default function GamesPage() {
         </a>
       </header>
 
+      <OwnGameBanner />
       <GamesTable games={games} />
 
       <p className="mt-3 text-xs leading-5 text-black/45">

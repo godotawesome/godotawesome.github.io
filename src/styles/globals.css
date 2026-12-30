@@ -93,6 +93,17 @@ a:hover {
   @apply mb-6 w-full border-collapse text-sm;
 }
 
+/* Wide tables scroll inside themselves on phones. A page wider than the screen also pushes fixed boxes out of view. */
+@media (max-width: 767px) {
+  .article-post table {
+    @apply block overflow-x-auto;
+  }
+}
+
+.article-post iframe {
+  @apply max-w-full;
+}
+
 .article-post th,
 .article-post td {
   @apply border border-black/10 px-3 py-2 text-left;
@@ -139,4 +150,16 @@ a:hover {
 
 .ad-slot {
   @apply my-6 flex min-h-[90px] w-full items-center justify-center overflow-hidden rounded-md bg-black/[0.02];
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .own-game-in {
+    animation: own-game-in 0.3s ease-out;
+  }
+}
+
+@keyframes own-game-in {
+  from {
+    transform: translateY(100%);
+  }
 }

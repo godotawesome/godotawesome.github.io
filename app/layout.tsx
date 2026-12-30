@@ -4,6 +4,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CookieConsent } from "@/components/CookieConsent";
 import { Analytics } from "@/components/Analytics";
+import { OwnGamePopup } from "@/components/own-game/OwnGamePopup";
 import { getAllCategories, getAllTags } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="site-content min-h-[60vh] pt-6">{children}</main>
         <Footer />
         {/* <AadsSticky /> — ads off; restore with policy updates if re-enabled */}
+        <OwnGamePopup />
         <CookieConsent />
         <Analytics />
       </body>
